@@ -75,6 +75,8 @@ document.querySelectorAll('.sg-copy').forEach(function (btn) {
 });
 </script>
 
+> **Results depend on the AI tool.** Each tool and model version follows the prompt a little differently, so your answer may look different from ours. In our testing (ten real Virginia job postings, November 2026), ChatGPT gave the most role-specific skills; Gemini and OpenAI's open model gpt-oss were well calibrated but more general, and gpt-oss often picked the wrong occupation code. Always check the occupation at onetonline.org.
+
 ## Review and edit before using
 
 This prompt gives you a first draft, not an answer. Before you use the result:
