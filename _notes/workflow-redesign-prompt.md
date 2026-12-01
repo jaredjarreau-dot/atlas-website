@@ -68,7 +68,7 @@ document.querySelectorAll('.sg-copy').forEach(function (btn) {
 });
 </script>
 
-> **Results depend on the AI tool.** Each tool and model version follows the prompt a little differently, so your answer may look different from ours. In our testing (six workflows, November 2026), OpenAI's open model gpt-oss followed the format most closely and kept the answer to about a page and a half; Gemini 2.5 Flash covered every step but ran about three pages. Every tool sometimes mislabels the AI level, so check those first.
+> **Results depend on the AI tool.** Each tool and model version follows the prompt a little differently, so your answer may look different from ours. In our testing (six workflows, four AI tools, November–December 2026), **Claude Opus 5.5 performed best**: it completed every section and stayed within two to three pages. ChatGPT in thinking mode was just as complete but ran longer; Gemini 2.5 Flash and OpenAI's open model gpt-oss skipped parts. Every tool sometimes mislabels the AI level, so check those first.
 
 ## Review and edit before using
 
