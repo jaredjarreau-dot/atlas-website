@@ -2091,3 +2091,13 @@ a {
     .dt-sub-items { display: none; }
     .dt-tier-price { font-size: 0.9rem; }
 }
+
+/* SWaM certification line in the footer (added Dec 2026) */
+.footer-swam {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.4);
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-left: 24px;
+}
+@media (max-width: 900px) { .footer-swam { margin-left: 0; } }
