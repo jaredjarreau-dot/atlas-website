@@ -154,7 +154,7 @@ ARTICLE_TEMPLATE = """\
 
 <footer id="footer-bar" role="contentinfo">
     <span class="footer-bar-center">&copy; 2026 Atlas Strategies. All rights reserved.</span>
-    <span class="footer-swam">Virginia SWaM Certified Small &amp; Micro Business (#846461)</span>
+    <span class="footer-swam">SWaM Certified Small Business</span>
     <a href="/field-notes.html" class="footer-fn-link">Field Notes</a>
     <a href="/referrals.html" class="footer-fn-link">Refer a Client</a>
 </footer>
@@ -193,7 +193,7 @@ INDEX_TEMPLATE = """\
 
 <footer id="footer-bar" role="contentinfo">
     <span class="footer-bar-center">&copy; 2026 Atlas Strategies. All rights reserved.</span>
-    <span class="footer-swam">Virginia SWaM Certified Small &amp; Micro Business (#846461)</span>
+    <span class="footer-swam">SWaM Certified Small Business</span>
     <a href="/field-notes.html" class="footer-fn-link">Field Notes</a>
     <a href="/referrals.html" class="footer-fn-link">Refer a Client</a>
 </footer>
