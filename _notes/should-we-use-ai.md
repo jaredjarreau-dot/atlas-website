@@ -73,7 +73,7 @@ Investing in AI isn't wrong. Making it the foundation, the first thing you look 
 
 So how do you build the pyramid right side up? The last big workforce revolution offers a lesson.
 
-In 1913, Henry Ford rolled out the moving assembly line at Highland Park, built on the new technology of his day: electricity. It cut the time to assemble a Model T chassis from about 12 hours to about 90 minutes. The owners got a faster line, and management got the output. The workers got a faster, more monotonous job for the same pay, and they voted with their feet. Turnover hit 370% that year: Ford hired more than 50,000 people to keep about 13,600 on the payroll. On a typical day, about 10% of the workforce didn't show up.
+In 1913, Henry Ford rolled out the moving assembly line at Highland Park, built on the new technology of his day: electricity. It cut the time to assemble a Model T chassis from more than 12 hours to about 90 minutes. The owners got a faster line, and management got the output. The workers got a faster, more monotonous job for the same pay, and they voted with their feet. Turnover hit 370% that year: Ford hired more than 50,000 people to keep about 13,600 on the payroll. On a typical day, about 10% of the workforce didn't show up.
 
 The technology worked. The adoption didn't.
 
