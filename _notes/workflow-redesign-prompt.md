@@ -3,6 +3,7 @@ title: "The Workflow Redesign Prompt: A Fresh Route From Inputs to Output"
 seo_title: "Workflow Redesign Prompt for AI Job Redesign"
 slug: workflow-redesign-prompt
 date: 2026-12-11
+order: 4
 summary: "A free, copy-and-paste AI prompt: give it a workflow's inputs and output, and it proposes a simpler route, flags tasks to cut, finds where the work waits, and suggests how much AI each task should get."
 seo_description: "A free AI prompt that proposes a simpler workflow from its inputs and output, flags tasks to cut, and suggests how much AI each task should get."
 ---

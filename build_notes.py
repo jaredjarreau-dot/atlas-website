@@ -268,9 +268,11 @@ def build():
             "summary": meta.get("card_summary", summary),
             "date_str": date_str,
             "dt": dt,
+            "order": int(meta.get("order", 99)),
         })
 
-    # Sort newest first
+    # Sort newest first; posts sharing a date use the optional `order:` field (1 = top)
+    posts.sort(key=lambda p: p["order"])
     posts.sort(key=lambda p: sort_key(p["dt"]), reverse=True)
 
     cards = "".join(

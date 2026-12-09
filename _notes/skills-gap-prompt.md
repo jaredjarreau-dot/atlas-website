@@ -3,6 +3,7 @@ title: "The Skills Gap Prompt: Redesigning a Role Without Leaving People Behind"
 seo_title: "The Skills Gap Prompt for Redesigned Roles"
 slug: skills-gap-prompt
 date: 2026-12-11
+order: 5
 summary: "A free, copy-and-paste AI prompt that compares a current job description with the redesigned role, shows the skills gap, and suggests how to develop the people in the role today."
 seo_description: "A free, copy-and-paste AI prompt that compares a current job with the redesigned role, shows the skills gap, and suggests how to develop your people."
 ---
