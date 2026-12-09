@@ -1,5 +1,5 @@
 ---
-title: "The Workflow Redesign Prompt: A Fresh Route From Inputs to Output"
+title: "The Workflow Redesign Prompt: A Novel Route From Inputs to Output"
 seo_title: "Workflow Redesign Prompt for AI Job Redesign"
 slug: workflow-redesign-prompt
 date: 2026-12-11
@@ -8,7 +8,7 @@ summary: "A free, copy-and-paste AI prompt: give it a workflow's inputs and outp
 seo_description: "A free AI prompt that proposes a simpler workflow from its inputs and output, flags tasks to cut, and suggests how much AI each task should get."
 ---
 
-This prompt gives an AI tool a workflow's inputs and its output, without today's route, and asks for a fresh way to get there. It labels today's steps by the value they add, flags what to cut, and suggests how much AI each task in the new route should get, using the six levels from the [Find the Balance Point](/field-notes/find-the-balance-point.html) decision tree. It then checks each AI task against the tools you already have, such as Microsoft 365 Copilot, and marks it ready, needing setup, or a gap. It also finds where the work waits (approvals, handoffs, meetings), sets standards for what the AI should produce, draws a simple text flow map, compares today with the redesign in a table, and checks what the change does to the job itself. Paste it into any AI chat tool and replace the [brackets] with your own content.
+This prompt gives an AI tool a workflow's inputs and its output, without today's route, and asks for a novel way to get there. It labels today's steps by the value they add, flags what to cut, and suggests how much AI each task in the new route should get, using the six levels from the [Find the Balance Point](/field-notes/find-the-balance-point.html) decision tree. It then checks each AI task against the tools you already have, such as Microsoft 365 Copilot, and marks it ready, needing setup, or a gap. It also finds where the work waits (approvals, handoffs, meetings), sets standards for what the AI should produce, draws a simple text flow map, compares today with the redesign in a table, and checks what the change does to the job itself. Paste it into any AI chat tool and replace the [brackets] with your own content.
 
 <style>
 .sg-prompt { position: relative; margin: 28px 0 36px; border: 1px solid var(--card-border); border-left: 4px solid var(--gold); border-radius: 6px; background: #F7F5F2; }
@@ -22,7 +22,7 @@ This prompt gives an AI tool a workflow's inputs and its output, without today's
 
 <div class="sg-prompt">
 <button type="button" class="sg-copy" data-target="sg-prompt-text" aria-label="Copy the prompt to your clipboard">Copy prompt</button>
-<pre id="sg-prompt-text">You are an experienced work-design consultant. I'm redesigning one workflow and want a fresh way to get from the inputs to the output. Don't copy how we do it today.
+<pre id="sg-prompt-text">You are an experienced work-design consultant. I'm redesigning one workflow and want a novel way to get from the inputs to the output. Don't copy how we do it today.
 
 WORKFLOW
 - The output it must deliver: [the output, and what "good" looks like]
