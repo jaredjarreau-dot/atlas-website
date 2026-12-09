@@ -12,7 +12,12 @@ seo_description: "Where you earn an AI job redesign: what makes a job worth doin
 img { max-width: 100%; height: auto; border-radius: 6px; margin: 14px 0 6px; }
 .caption { font-size: 14px; color: #6B6B6B; margin: 0 0 26px; }
 .series { border-left: 4px solid var(--gold); background: #F7F5F2; padding: 14px 18px; margin: 22px 0 30px; font-size: 15px; line-height: 1.6; }
-.questions { border-left: 4px solid var(--navy); padding: 4px 18px; margin: 18px 0 24px; }
+.questions { background: #F7F5F2; border-left: 4px solid var(--navy); border-radius: 0 6px 6px 0; padding: 16px 22px; margin: 18px 0 24px; }
+.questions ul { list-style: none; margin: 0; padding: 0; counter-reset: q; }
+.questions li { counter-increment: q; position: relative; padding: 7px 0 7px 38px; margin: 0; font-size: 17px; font-weight: 600; color: var(--navy); border-bottom: 1px solid #E6E1D8; }
+.questions li:last-child { border-bottom: none; }
+.questions li::before { content: counter(q); position: absolute; left: 0; top: 7px; width: 24px; height: 24px; border-radius: 50%; background: var(--navy); color: #fff; font-size: 13px; line-height: 24px; text-align: center; }
+.questions li p { margin: 0; }
 table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 15px; line-height: 1.5; }
 th, td { padding: 10px 12px; border-bottom: 1px solid var(--card-border); text-align: left; vertical-align: top; }
 th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
@@ -51,7 +56,7 @@ We answered them in five steps, one role at a time.
 
 ## 1. Back to basics: what makes a job worth doing?
 
-Before you rebuild anything, get back to basics. About 50 years of work design research boils down to six things that make a job compelling: the kind someone wants to do, and stays engaged in. Treat them as design criteria for everything that follows.
+Before you rebuild anything, get back to basics. About 50 years of work design research boils down to six things that make a job compelling: the kind someone wants to do, and stays engaged in. That isn't just good for the person. Engaged people who stay, keep learning and own their results are what create the most value for the organization over the long run. So treat these six as design criteria for everything that follows.
 
 | What makes it worth doing | AI used irresponsibly | AI used responsibly |
 |---|---|---|
@@ -94,12 +99,10 @@ Your workflow isn't Go. Go has a clear goal, fixed rules and millions of practic
 
 **Then run each task through the tree.** With a proposed workflow next to today's, take each task in the new one through these questions.
 
-![Decision tree: start by asking if the task adds value, then five yes-or-no questions that stop at a level](/images/balance-point/balance-point-tree.jpg)
-<p class="caption">Start with AI running the task alone, then add the person back one level at a time. The first yes is the stop.</p>
 
 **Start: does this task add value to the output?** If not, cut it, unless there's a compliance or regulatory reason it has to stay. Michael Hammer said it in 1990: "Don't automate, obliterate."
 
-Then walk the questions in order. The first yes is the stop. If nothing passes, the task stays with the person.
+Then walk the questions in order, starting with AI running the task alone and adding the person back one level at a time. The first yes is the stop. If nothing passes, the task stays with the person.
 
 | # | Question | If yes, stop at |
 |---|---|---|
@@ -146,11 +149,12 @@ In Asana's survey of knowledge workers, 58% of the day goes to work about work: 
 
 Remember Ford and electricity from [step 1](/field-notes/should-we-use-ai.html)? Here's how he built that workflow. When factories got electricity, most just swapped the big steam engine for a big electric motor and kept the same floor plan. Productivity barely moved for decades. Ford redesigned instead: motors on groups of machines, then on each machine, so every tool could sit where the work needed it, in the order the work happens. That redesign helped make the moving assembly line possible.
 
-AI is the same. Swap it in and the day doesn't change. Redesign the work and it does. Three basics:
+AI is the same. Swap it in and the day doesn't change. Redesign the work and it does. Two places to start:
 
-1. **Find where the work waits.** AI can draft the offer letter in five minutes, but if it still needs three signatures and waits for Tuesday's comp meeting, you saved five minutes, not two weeks. Approve by exception: inside the pre-approved range, it goes straight through. Same for meetings: if a meeting exists to share status, maybe a summary replaces it. Keep meetings for decisions and relationships.
-2. **Don't automate a mess.** The tree already cut tasks that don't add value. Do the same with the steps between them before you add AI, or you just get the mess faster.
-3. **Limit AI slop.** AI makes output cheap, so we get more of it. Ask a question, get back 100 pages. Nobody reads it, so it gets summarized, and soon we're reading summaries of summaries. In a 2025 survey, 40% of U.S. desk workers had received this kind of "workslop" in the past month, and each piece took about two hours to deal with. Set rules up front for what AI output should look like, ask for less, and remember that the sender owns what they send.
+1. **Find the wasted time.** AI can draft the offer letter in five minutes, but if it still needs three signatures and waits for Tuesday's comp meeting, you saved five minutes, not two weeks. Approve by exception: inside the pre-approved range, it goes straight through. Same for meetings: if a meeting exists to share status, maybe a summary replaces it. Keep meetings for decisions and relationships.
+2. **Limit AI slop.** AI makes output cheap, so we get more of it. Ask a question, get back 100 pages. Nobody reads it, so it gets summarized, and soon we're reading summaries of summaries. In a 2025 survey, 40% of U.S. desk workers had received this kind of "workslop" in the past month, and each piece took about two hours to deal with. Set rules up front for what AI output should look like, ask for less, and remember that the sender owns what they send.
+
+A tangent worth taking: the anthropologist David Graeber's 2018 book *Bullshit Jobs* argued that a lot of work exists mainly to look like work: the box-tickers, the status reports nobody reads, the meetings about meetings. He opened with a 2015 YouGov poll in which 37% of British workers said their job didn't make a meaningful contribution to the world. Later studies found that share much lower, but anyone who has sat through a status meeting knows the feeling. AI makes that kind of work cheaper to produce, so it can grow instead of shrink. The redesign is your chance to ask, for every recurring report and meeting, whether it adds value to the output, just as the tree asks of every task.
 
 Then decide what fills the freed-up time: the backlog, the hard cases and exceptions, reviewing and owning the AI's output, customers and colleagues, learning and coaching, even time off. Check the result against the six basics from stop 1.
 
@@ -162,11 +166,7 @@ Then decide what fills the freed-up time: the backlog, the hard cases and except
 2. You placed each task on the human-AI balance, not a yes-or-no.
 3. You let AI propose a novel route, then ran every task through the tree, cutting what doesn't add value.
 4. You checked the plan against the all-in cost and the risk, and tested it before go-live.
-5. You decided where the freed-up time goes, instead of letting the inbox decide.
-
-## Putting it to work
-
-Start with part of the workflow you mapped in step 2. Use the [Workflow Redesign Prompt](/field-notes/workflow-redesign-prompt.html) to propose a new route, find each task's balance point, then put the plan through the boss fight. Early on you won't have real dollars, so estimate, and firm up the numbers as the plan takes shape.
+5. You found the wasted time and decided where the freed-up time goes, instead of letting the inbox decide.
 
 ## Next
 
@@ -174,6 +174,6 @@ The job is rebuilt. [Step 4](/field-notes/identify-the-skills.html) connects it 
 
 <div class="sources" markdown="1">
 
-**Sources:** Hackman & Oldham (1976, 1980), the Job Characteristics Model; Humphrey, Nahrgang & Morgeson (2007), a meta-analysis of 259 studies, *Journal of Applied Psychology*; Parker's SMART work design. Wu et al. (2025), "Human-generative AI collaboration enhances task performance but undermines intrinsic motivation," *Scientific Reports*. The six levels adapt Kevin Feng, David McDonald and Amy Zhang's ["Levels of Autonomy for AI Agents"](https://arxiv.org/abs/2506.12469) (2025); their method of starting with no human help and adding it back until results meet the bar is the basis for the tree. The No AI level, the descriptions and the questions are mine. Shao et al. (2025), "Future of Work with AI Agents," Stanford. Shin, Kim, van Opheusden & Griffiths (2023), *PNAS*. Michael Hammer (1990), "Reengineering Work: Don't Automate, Obliterate," *Harvard Business Review*. *Moffatt v. Air Canada*, 2024 BCCRT 149. Asana, Anatomy of Work Index (2022). Paul David (1990), "The Dynamo and the Computer," *American Economic Review*. Stanford Social Media Lab and BetterUp Labs, "AI-Generated 'Workslop' Is Destroying Productivity," *Harvard Business Review* (Sept. 2025).
+**Sources:** David Graeber, *Bullshit Jobs: A Theory* (Simon & Schuster, 2018). Hackman & Oldham (1976, 1980), the Job Characteristics Model; Humphrey, Nahrgang & Morgeson (2007), a meta-analysis of 259 studies, *Journal of Applied Psychology*; Parker's SMART work design. Wu et al. (2025), "Human-generative AI collaboration enhances task performance but undermines intrinsic motivation," *Scientific Reports*. The six levels adapt Kevin Feng, David McDonald and Amy Zhang's ["Levels of Autonomy for AI Agents"](https://arxiv.org/abs/2506.12469) (2025); their method of starting with no human help and adding it back until results meet the bar is the basis for the tree. The No AI level, the descriptions and the questions are mine. Shao et al. (2025), "Future of Work with AI Agents," Stanford. Shin, Kim, van Opheusden & Griffiths (2023), *PNAS*. Michael Hammer (1990), "Reengineering Work: Don't Automate, Obliterate," *Harvard Business Review*. *Moffatt v. Air Canada*, 2024 BCCRT 149. Asana, Anatomy of Work Index (2022). Paul David (1990), "The Dynamo and the Computer," *American Economic Review*. Stanford Social Media Lab and BetterUp Labs, "AI-Generated 'Workslop' Is Destroying Productivity," *Harvard Business Review* (Sept. 2025).
 
 </div>

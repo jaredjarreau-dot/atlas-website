@@ -12,7 +12,12 @@ seo_description: "Connect a redesigned job to people: update the job description
 img { max-width: 100%; height: auto; border-radius: 6px; margin: 14px 0 6px; }
 .caption { font-size: 14px; color: #6B6B6B; margin: 0 0 26px; }
 .series { border-left: 4px solid var(--gold); background: #F7F5F2; padding: 14px 18px; margin: 22px 0 30px; font-size: 15px; line-height: 1.6; }
-.questions { border-left: 4px solid var(--navy); padding: 4px 18px; margin: 18px 0 24px; }
+.questions { background: #F7F5F2; border-left: 4px solid var(--navy); border-radius: 0 6px 6px 0; padding: 16px 22px; margin: 18px 0 24px; }
+.questions ul { list-style: none; margin: 0; padding: 0; counter-reset: q; }
+.questions li { counter-increment: q; position: relative; padding: 7px 0 7px 38px; margin: 0; font-size: 17px; font-weight: 600; color: var(--navy); border-bottom: 1px solid #E6E1D8; }
+.questions li:last-child { border-bottom: none; }
+.questions li::before { content: counter(q); position: absolute; left: 0; top: 7px; width: 24px; height: 24px; border-radius: 50%; background: var(--navy); color: #fff; font-size: 13px; line-height: 24px; text-align: center; }
+.questions li p { margin: 0; }
 table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 15px; line-height: 1.5; }
 th, td { padding: 10px 12px; border-bottom: 1px solid var(--card-border); text-align: left; vertical-align: top; }
 th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
@@ -69,13 +74,9 @@ Take your company's name off the job descriptions, never use employee names, and
 
 The same skill shows up at very different levels. Take writing. O*NET's scale runs from writing down a guest's order (level 2) to an email to staff outlining new directives (level 4) to a novel for publication (level 6). Same skill, three very different jobs, and three very different paychecks.
 
-For each skill, set the level the redesigned job needs. O*NET rates every skill in every occupation by importance and level, which gives you a starting point.
+For each skill, set the level the redesigned job needs. O*NET rates every skill in every occupation by importance and level, which gives you a starting point. If you use the Skills Gap Prompt, check the levels it suggests against what the work really needs.
 
 One more check from my comp seat: when the job description changes, re-check the FLSA classification. If the judgment part of the job moved to AI, it may not be exempt anymore.
-
-## Putting it to work
-
-For the role you redesigned in step 3, update the job description, then run the current and new versions through the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Check the proficiency levels it suggests against what the work really needs.
 
 ## Next
 

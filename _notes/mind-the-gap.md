@@ -12,7 +12,12 @@ seo_description: "Compare the skills a redesigned job needs with what your peopl
 img { max-width: 100%; height: auto; border-radius: 6px; margin: 14px 0 6px; }
 .caption { font-size: 14px; color: #6B6B6B; margin: 0 0 26px; }
 .series { border-left: 4px solid var(--gold); background: #F7F5F2; padding: 14px 18px; margin: 22px 0 30px; font-size: 15px; line-height: 1.6; }
-.questions { border-left: 4px solid var(--navy); padding: 4px 18px; margin: 18px 0 24px; }
+.questions { background: #F7F5F2; border-left: 4px solid var(--navy); border-radius: 0 6px 6px 0; padding: 16px 22px; margin: 18px 0 24px; }
+.questions ul { list-style: none; margin: 0; padding: 0; counter-reset: q; }
+.questions li { counter-increment: q; position: relative; padding: 7px 0 7px 38px; margin: 0; font-size: 17px; font-weight: 600; color: var(--navy); border-bottom: 1px solid #E6E1D8; }
+.questions li:last-child { border-bottom: none; }
+.questions li::before { content: counter(q); position: absolute; left: 0; top: 7px; width: 24px; height: 24px; border-radius: 50%; background: var(--navy); color: #fff; font-size: 13px; line-height: 24px; text-align: center; }
+.questions li p { margin: 0; }
 table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 15px; line-height: 1.5; }
 th, td { padding: 10px 12px; border-bottom: 1px solid var(--card-border); text-align: left; vertical-align: top; }
 th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
