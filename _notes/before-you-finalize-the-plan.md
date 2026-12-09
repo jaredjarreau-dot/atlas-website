@@ -23,6 +23,8 @@ Part 1: <a href="/field-notes/should-we-use-ai.html">"Should we use AI?" is an i
 Part 2: <a href="/field-notes/find-the-balance-point.html">Find the balance point, one task at a time</a><br>
 Part 3: Before you finalize the plan (you're here)</div>
 
+<div class="series"><strong>Free tool: the AI Redesign Cost Ledger and Risk Check.</strong> <a href="/downloads/AI_Redesign_Cost_Ledger_and_Risk_Check.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year cost ledger at unsubsidized prices, with a worked example, and a traffic-light risk check that tells you the most AI a task can have. Free to use and adapt, with credit to Atlas Strategies.</div>
+
 [Part 2](/field-notes/find-the-balance-point.html) gave every task a balance point. A balance point is a draft until it survives three checks: what it really costs, whether the volume and timing justify it, and what happens when it goes wrong. If a task loses one of these, step it back one level for now and revisit it later.
 
 ## 1. Economics: what's the all-in cost?
