@@ -95,4 +95,4 @@ This prompt gives you a brainstorm, not a decision. You're still accountable for
 
 Once the workflow is redesigned, map the skills the new role needs with the free [Skills Gap Prompt](/field-notes/skills-gap-prompt.html).
 
-*Built for the AI Ready RVA HR Cohort workshop, December 11, 2026.*
+*Shared at the AI Ready RVA workshop "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI," December 11, 2026.*
