@@ -43,7 +43,7 @@ We answered them in five steps, one role at a time.
 
 This is step 1: start with a people commitment.
 
-## The wrong question
+## Is cutting heads the only plan?
 
 Gallup's engagement findings are concerning. Since 2020, the share of engaged U.S. employees has dropped from 36% to 29%, and the share who are actively disengaged has climbed from 14% to 18%. That's where engagement stood as AI started showing up at work.
 
@@ -61,13 +61,23 @@ Forty-year careers with one employer were common not that long ago. Few people e
 
 **Bet three: stay fully human, as a competitive advantage.** That's a legitimate strategy, and everything in this series still works if you choose it.
 
-Fear is an effective motivator, but it's a one-trick pony. It leads to disengagement, and at the extreme, sabotage. In a 2025 survey by Writer, 31% of employees admitted to undermining their company's AI strategy, mostly in small ways, like ignoring the approved tools. Meanwhile, 59% of U.S. employees told Edelman they'd be more enthusiastic about AI if they believed their employer was using it to make them more productive, not to cut jobs. That's your business case.
+Employees notice which bet you're making. In an Edelman poll, 59% of U.S. employees said they'd be more enthusiastic about AI if they believed their employer was using it to make them more productive, not to cut jobs.
 
 Investing in AI isn't wrong. Making it the foundation, the first thing you look at, is.
 
+## Ford and the $5 day
+
+So how do you build the pyramid right side up? The last big workforce revolution offers a lesson.
+
+The AI of Henry Ford's day was electricity, and he used it to build the moving assembly line. The owners got a faster line, and management got the output. The workers got a faster, more monotonous job for the same pay. The incentives didn't line up, and it showed: turnover hit 370% in 1913.
+
+His fix was the $5 day. Before it, Ford paid about $2.34 for a nine-hour day. The $5 for an eight-hour day was wages plus a profit-sharing bonus, roughly doubling pay, with strings attached. By 1914, turnover was down to 54%, and productivity rose alongside it. His thanks? His own shareholders, the Dodge brothers, sued him.
+
+Ford had a technology plan. What he was missing, until the $5 day, was an answer for the people doing the work.
+
 ## What's in it for me?
 
-From my background in rewards, there's one radio station everyone is tuned to: WII-FM, What's In It For Me. Every group touched by an AI redesign is listening.
+From my background in rewards, there's one radio station everyone is tuned to: WII-FM, What's In It For Me. Ford's owners, managers and workers were all listening, and so is every group touched by an AI redesign today.
 
 | Group | What they might get from AI adoption |
 |---|---|
@@ -78,12 +88,6 @@ From my background in rewards, there's one radio station everyone is tuned to: W
 The employee column was the hardest to fill in, and that's the point. If you can't answer WII-FM for employees, why would they adopt?
 
 The manager column has a twist of its own. Management roles are often sized by headcount today. If a VP goes from $10 million in revenue with 50 people to $20 million with five, is that a demotion? How we size and pay management roles will have to change.
-
-## Ford and the $5 day
-
-Henry Ford faced the same problem a century ago. The AI of his day was electricity, and he used it to build the moving assembly line. Same three groups, three different answers to WII-FM. The owners got a faster line, and management got the output. The workers got a faster, more monotonous job for the same pay. The incentives didn't line up, and it showed: turnover hit 370% in 1913.
-
-His fix was the $5 day. Before it, Ford paid about $2.34 for a nine-hour day. The $5 for an eight-hour day was wages plus a profit-sharing bonus, roughly doubling pay, with strings attached. By 1914, turnover was down to 54%, and productivity rose alongside it. His thanks? His own shareholders, the Dodge brothers, sued him.
 
 Profit sharing was Ford's answer. Yours might be different. A menu, not a ranking:
 
@@ -108,6 +112,6 @@ With the people commitment in place, [step 2](/field-notes/break-down-the-work.h
 
 <div class="sources" markdown="1">
 
-**Sources:** Gallup, U.S. employee engagement (Oct. 28, 2026). Klarna CEO Sebastian Siemiatkowski, Bloomberg TV (Dec. 2024). Writer and Workplace Intelligence, generative AI adoption survey (2025). Edelman Trust Barometer Flash Poll, "Trust and AI at a Crossroads" (Nov. 2025). Raff & Summers (1987), "Did Henry Ford Pay Efficiency Wages?", *Journal of Labor Economics*.
+**Sources:** Gallup, U.S. employee engagement (Oct. 28, 2026). Klarna CEO Sebastian Siemiatkowski, Bloomberg TV (Dec. 2024). Edelman Trust Barometer Flash Poll, "Trust and AI at a Crossroads" (Nov. 2025). Raff & Summers (1987), "Did Henry Ford Pay Efficiency Wages?", *Journal of Labor Economics*.
 
 </div>
