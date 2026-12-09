@@ -17,6 +17,8 @@ table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 
 th, td { padding: 10px 12px; border-bottom: 1px solid var(--card-border); text-align: left; vertical-align: top; }
 th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 @media (max-width: 600px) { table { font-size: 14px; } th, td { padding: 8px 6px; } }
+.sources, .sources p { font-size: 13px !important; line-height: 1.55 !important; color: #6B6B6B; }
+.sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
 <div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
@@ -162,14 +164,16 @@ Then decide what fills the freed-up time: the backlog, the hard cases and except
 4. You checked the plan against the all-in cost and the risk, and tested it before go-live.
 5. You decided where the freed-up time goes, instead of letting the inbox decide.
 
-## Your turn
+## Putting it to work
 
-Take part of the workflow you broke down in step 2. Use the [Workflow Redesign Prompt](/field-notes/workflow-redesign-prompt.html) to propose a new route, find each task's balance point, then run it through the boss fight. You won't have real dollars yet, so estimate.
+Start with part of the workflow you mapped in step 2. Use the [Workflow Redesign Prompt](/field-notes/workflow-redesign-prompt.html) to propose a new route, find each task's balance point, then put the plan through the boss fight. Early on you won't have real dollars, so estimate, and firm up the numbers as the plan takes shape.
 
 ## Next
 
 The job is rebuilt. [Step 4](/field-notes/identify-the-skills.html) connects it to people: the skills the redesigned job needs.
 
-## Sources
+<div class="sources" markdown="1">
 
-Hackman & Oldham (1976, 1980), the Job Characteristics Model; Humphrey, Nahrgang & Morgeson (2007), a meta-analysis of 259 studies, *Journal of Applied Psychology*; Parker's SMART work design. Wu et al. (2025), "Human-generative AI collaboration enhances task performance but undermines intrinsic motivation," *Scientific Reports*. The six levels adapt Kevin Feng, David McDonald and Amy Zhang's ["Levels of Autonomy for AI Agents"](https://arxiv.org/abs/2506.12469) (2025); their method of starting with no human help and adding it back until results meet the bar is the basis for the tree. The No AI level, the descriptions and the questions are mine. Shao et al. (2025), "Future of Work with AI Agents," Stanford. Shin, Kim, van Opheusden & Griffiths (2023), *PNAS*. Michael Hammer (1990), "Reengineering Work: Don't Automate, Obliterate," *Harvard Business Review*. *Moffatt v. Air Canada*, 2024 BCCRT 149. Asana, Anatomy of Work Index (2022). Paul David (1990), "The Dynamo and the Computer," *American Economic Review*. Stanford Social Media Lab and BetterUp Labs, "AI-Generated 'Workslop' Is Destroying Productivity," *Harvard Business Review* (Sept. 2025).
+**Sources:** Hackman & Oldham (1976, 1980), the Job Characteristics Model; Humphrey, Nahrgang & Morgeson (2007), a meta-analysis of 259 studies, *Journal of Applied Psychology*; Parker's SMART work design. Wu et al. (2025), "Human-generative AI collaboration enhances task performance but undermines intrinsic motivation," *Scientific Reports*. The six levels adapt Kevin Feng, David McDonald and Amy Zhang's ["Levels of Autonomy for AI Agents"](https://arxiv.org/abs/2506.12469) (2025); their method of starting with no human help and adding it back until results meet the bar is the basis for the tree. The No AI level, the descriptions and the questions are mine. Shao et al. (2025), "Future of Work with AI Agents," Stanford. Shin, Kim, van Opheusden & Griffiths (2023), *PNAS*. Michael Hammer (1990), "Reengineering Work: Don't Automate, Obliterate," *Harvard Business Review*. *Moffatt v. Air Canada*, 2024 BCCRT 149. Asana, Anatomy of Work Index (2022). Paul David (1990), "The Dynamo and the Computer," *American Economic Review*. Stanford Social Media Lab and BetterUp Labs, "AI-Generated 'Workslop' Is Destroying Productivity," *Harvard Business Review* (Sept. 2025).
+
+</div>

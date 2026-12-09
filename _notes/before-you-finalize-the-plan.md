@@ -17,6 +17,8 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 .check li { margin-bottom: 8px; }
 @media (max-width: 600px) { table { font-size: 14px; } th, td { padding: 8px 6px; } }
 @media print { header, footer, .cta, nav { display: none !important; } body { background: #fff; } }
+.sources, .sources p { font-size: 13px !important; line-height: 1.55 !important; color: #6B6B6B; }
+.sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
 <div class="series"><strong>Free tool: the AI Redesign Cost Ledger and Risk Check.</strong> <a href="/downloads/AI_Redesign_Cost_Ledger_and_Risk_Check.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year cost ledger at unsubsidized prices, with a worked example, and a traffic-light risk check that tells you the most AI a task can have.</div>
@@ -94,6 +96,8 @@ If it doesn't pass, step the task one level closer to the person and test again.
 
 *Shared at the AI Ready RVA workshop "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI," December 11, 2026.*
 
-## Sources
+<div class="sources" markdown="1">
 
-Gartner (2025), "Over 40% of Agentic AI Projects Will Be Canceled by End of 2027." The cost ledger's risk adjustment follows Forrester's Total Economic Impact methodology; the risk check is adapted from the Government of Canada's Algorithmic Impact Assessment and the NIST AI Risk Management Framework. *Moffatt v. Air Canada*, 2024 BCCRT 149. FAA Safety Alerts for Operators 13002 (2013) and 17007 (2017).
+**Sources:** Gartner (2025), "Over 40% of Agentic AI Projects Will Be Canceled by End of 2027." The cost ledger's risk adjustment follows Forrester's Total Economic Impact methodology; the risk check is adapted from the Government of Canada's Algorithmic Impact Assessment and the NIST AI Risk Management Framework. *Moffatt v. Air Canada*, 2024 BCCRT 149. FAA Safety Alerts for Operators 13002 (2013) and 17007 (2017).
+
+</div>

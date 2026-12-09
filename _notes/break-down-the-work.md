@@ -17,6 +17,8 @@ table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 
 th, td { padding: 10px 12px; border-bottom: 1px solid var(--card-border); text-align: left; vertical-align: top; }
 th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 @media (max-width: 600px) { table { font-size: 14px; } th, td { padding: 8px 6px; } }
+.sources, .sources p { font-size: 13px !important; line-height: 1.55 !important; color: #6B6B6B; }
+.sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
 <div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
@@ -78,16 +80,18 @@ If you've heard "we rolled out AI and nothing changed," that's usually why. Map 
 - **Find a willing manager,** someone who likes process improvement. They'll be your biggest cheerleader when the workflow gets fixed.
 - **Go one level up when you're ready.** In a full engagement, I'd start with a sub-function, like Total Rewards, rather than one role. For learning the method, one role and one workflow is plenty.
 
-## Your turn
+## Putting it to work
 
-Take a job you know and pick one workflow; you won't cover the whole job. On a whiteboard or a page, put the outputs on the right, the inputs on the left and today's tasks in the middle.
+Pick one workflow from one job; you don't need to cover the whole job. Lay it out with the outputs on the right, the inputs on the left and today's tasks in the middle.
 
-You're still not thinking about AI. This is the work as it's done today. It can be exhaustive or fairly simple, but everything else builds on it.
+Leave AI out of it for now. This is the work as it's done today. The map can be exhaustive or simple, but everything else builds on it.
 
 ## Next
 
 [Step 3](/field-notes/find-the-balance-point.html) rebuilds the work: what makes a job worth doing, how much AI each task should get, and the checks a redesign has to pass before it goes live.
 
-## Sources
+<div class="sources" markdown="1">
 
-Chen & Stratton (2026), "Artificial Intelligence in the Firm: Bottlenecks in Software Production," Harvard working paper (Jellyfish data, 655 firms). Autor, Levy & Murnane (2003), "The Skill Content of Recent Technological Change," *Quarterly Journal of Economics* (the task-based view of work).
+**Sources:** Chen & Stratton (2026), "Artificial Intelligence in the Firm: Bottlenecks in Software Production," Harvard working paper (Jellyfish data, 655 firms). Autor, Levy & Murnane (2003), "The Skill Content of Recent Technological Change," *Quarterly Journal of Economics* (the task-based view of work).
+
+</div>

@@ -17,6 +17,8 @@ table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 
 th, td { padding: 10px 12px; border-bottom: 1px solid var(--card-border); text-align: left; vertical-align: top; }
 th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 @media (max-width: 600px) { table { font-size: 14px; } th, td { padding: 8px 6px; } }
+.sources, .sources p { font-size: 13px !important; line-height: 1.55 !important; color: #6B6B6B; }
+.sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
 <div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
@@ -39,7 +41,7 @@ In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Rol
 
 We answered them in five steps, one role at a time.
 
-[Step 3](/field-notes/find-the-balance-point.html) rebuilt the job and made it one worth doing. This is step 4: identify the skills that stay human. In the workshop, steps 4 and 5 were the homework.
+[Step 3](/field-notes/find-the-balance-point.html) rebuilt the job and made it one worth doing. This is step 4: identify the skills that stay human.
 
 Here's where the redesign connects to people. Can the people you have today do the new job? That's the start of your workforce plan, and it begins with the skills the work needs. Four moves:
 
@@ -71,14 +73,16 @@ For each skill, set the level the redesigned job needs. O*NET rates every skill 
 
 One more check from my comp seat: when the job description changes, re-check the FLSA classification. If the judgment part of the job moved to AI, it may not be exempt anymore.
 
-## Your turn
+## Putting it to work
 
-Take the role you redesigned in step 3. Update its job description, then run the current and new descriptions through the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Check whether the proficiency levels it suggests match what the work really needs.
+For the role you redesigned in step 3, update the job description, then run the current and new versions through the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Check the proficiency levels it suggests against what the work really needs.
 
 ## Next
 
 You now know what the job needs: the demand side. [Step 5](/field-notes/mind-the-gap.html) compares it with what your people have today, and answers the four questions.
 
-## Sources
+<div class="sources" markdown="1">
 
-Harvard Business School and Burning Glass Institute (2024), "Skills-Based Hiring: The Long Road from Pronouncements to Practice." O*NET OnLine, U.S. Department of Labor: skills with importance and level ratings for every occupation.
+**Sources:** Harvard Business School and Burning Glass Institute (2024), "Skills-Based Hiring: The Long Road from Pronouncements to Practice." O*NET OnLine, U.S. Department of Labor: skills with importance and level ratings for every occupation.
+
+</div>

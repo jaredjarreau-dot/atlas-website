@@ -17,6 +17,8 @@ table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 
 th, td { padding: 10px 12px; border-bottom: 1px solid var(--card-border); text-align: left; vertical-align: top; }
 th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 @media (max-width: 600px) { table { font-size: 14px; } th, td { padding: 8px 6px; } }
+.sources, .sources p { font-size: 13px !important; line-height: 1.55 !important; color: #6B6B6B; }
+.sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
 <div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
@@ -43,11 +45,11 @@ This is step 1: start with a people commitment.
 
 ## The wrong question
 
-Start with the headlines your employees are reading. Amazon's CEO says AI "will reduce our total corporate workforce." Shopify wants teams to show why AI can't do the work before they ask for headcount. Salesforce's support team went from about 9,000 people to 5,000 as AI agents took on half the conversations.
+Gallup's engagement findings are concerning. Since 2020, the share of engaged U.S. employees has dropped from 36% to 29%, and the share who are actively disengaged has climbed from 14% to 18%. That's where engagement stood as AI started showing up at work.
 
-And here's the mood going in. Since 2020, Gallup has engagement down from 36% to 29%, and active disengagement up from 14% to 18%.
+The headlines aren't helping. Amazon's CEO told employees AI "will reduce our total corporate workforce." Shopify asks teams to show why AI can't do the work before they ask for more headcount. Salesforce's support team shrank from about 9,000 people to 5,000 as AI agents took over half the conversations.
 
-Those headlines all answer one question: how many people can AI replace? I think that's the wrong question, because it starts with the cut, not the work. Cutting heads might be an answer, but it belongs at the end of the process, not the start.
+Each of those stories is really about one question: how many people can AI replace? That's the wrong question. It starts with the cut instead of the work. Cuts may end up being part of the answer, but they belong at the end of the process, not the beginning.
 
 ## The social contract is changing
 
@@ -92,20 +94,20 @@ Profit sharing was Ford's answer. Yours might be different. A menu, not a rankin
 - **Voice:** involve the people who do the work in the redesign.
 - **Recognition,** and how managers are sized and paid.
 
-Bundles beat single levers. In a study of 36 steel finishing lines, incentive pay alone made no difference; it worked as part of a system with teams, job security and training.
-
 **Align the incentives, earn the adoption.**
 
-## Your turn: make it make $ense
+## Make it make $ense
 
-Hold your employee value proposition up against the three columns. Does it reward AI adoption, or at least make room for it? Remember, this isn't giving money away; it's a business case. Ford shared the gains because it made Ford more money.
+Hold your employee value proposition up against those three columns. Does it reward AI adoption, or at least make room for it? This isn't about giving money away. It's a business case: Ford shared the gains because it made Ford more money.
 
-*Your question:* how would you change your employee value proposition to earn adoption?
+The question every organization should be able to answer before it redesigns a single job: how will our value proposition change to earn adoption?
 
 ## Next
 
 With the people commitment in place, [step 2](/field-notes/break-down-the-work.html) breaks down the work: outputs, inputs, then the tasks that connect them.
 
-## Sources
+<div class="sources" markdown="1">
 
-Gallup, U.S. employee engagement (Oct. 28, 2026). Klarna CEO Sebastian Siemiatkowski, Bloomberg TV (Dec. 2024). Writer and Workplace Intelligence, generative AI adoption survey (2025). Edelman Trust Barometer Flash Poll, "Trust and AI at a Crossroads" (Nov. 2025). Raff & Summers (1987), "Did Henry Ford Pay Efficiency Wages?", *Journal of Labor Economics*. Ichniowski, Shaw & Prennushi (1997), "The Effects of Human Resource Management Practices on Productivity," *American Economic Review*.
+**Sources:** Gallup, U.S. employee engagement (Oct. 28, 2026). Klarna CEO Sebastian Siemiatkowski, Bloomberg TV (Dec. 2024). Writer and Workplace Intelligence, generative AI adoption survey (2025). Edelman Trust Barometer Flash Poll, "Trust and AI at a Crossroads" (Nov. 2025). Raff & Summers (1987), "Did Henry Ford Pay Efficiency Wages?", *Journal of Labor Economics*.
+
+</div>

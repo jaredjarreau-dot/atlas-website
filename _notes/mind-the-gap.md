@@ -17,6 +17,8 @@ table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 
 th, td { padding: 10px 12px; border-bottom: 1px solid var(--card-border); text-align: left; vertical-align: top; }
 th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 @media (max-width: 600px) { table { font-size: 14px; } th, td { padding: 8px 6px; } }
+.sources, .sources p { font-size: 13px !important; line-height: 1.55 !important; color: #6B6B6B; }
+.sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
 <div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
@@ -100,6 +102,8 @@ It isn't a get-rich-quick scheme. It takes effort and time, and it's a moving ta
 
 And if your organization wants to stay fully human, these principles still work: set every task to Practitioner. Designing a compelling job, counting the cost, managing the risk and getting the process basics right apply to every workflow. They applied in 1980, when Dolly sang about working 9 to 5, and they apply today.
 
-## Sources
+<div class="sources" markdown="1">
 
-Vendraminelli, Bojinov et al. (2025), Harvard Business School working paper on generative AI and cross-domain expertise. Gallup (July and Oct. 2026), analyses of AI adoption and employee engagement; associations, not proof of cause. McKinsey (March 2025), "The State of AI: How Organizations Are Rewiring to Capture Value."
+**Sources:** Vendraminelli, Bojinov et al. (2025), Harvard Business School working paper on generative AI and cross-domain expertise. Gallup (July and Oct. 2026), analyses of AI adoption and employee engagement; associations, not proof of cause. McKinsey (March 2025), "The State of AI: How Organizations Are Rewiring to Capture Value."
+
+</div>
