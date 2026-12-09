@@ -1,0 +1,84 @@
+---
+title: "Step 4: Identify the Skills That Stay Human"
+seo_title: "AI Job Redesign, Step 4: Identify the Skills That Stay Human"
+slug: identify-the-skills
+date: 2026-12-11
+order: 5
+summary: "Step 4 of 5: connect the redesigned job to people. Update the job description, agree on a skills language, map each human task to skills and set the proficiency each one needs."
+seo_description: "Connect a redesigned job to people: update the job description, agree on a skills taxonomy, map tasks to skills and set proficiency levels. Step 4 of 5 of an AI job redesign."
+---
+
+<style>
+img { max-width: 100%; height: auto; border-radius: 6px; margin: 14px 0 6px; }
+.caption { font-size: 14px; color: #6B6B6B; margin: 0 0 26px; }
+.series { border-left: 4px solid var(--gold); background: #F7F5F2; padding: 14px 18px; margin: 22px 0 30px; font-size: 15px; line-height: 1.6; }
+.questions { border-left: 4px solid var(--navy); padding: 4px 18px; margin: 18px 0 24px; }
+table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 15px; line-height: 1.5; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--card-border); text-align: left; vertical-align: top; }
+th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
+@media (max-width: 600px) { table { font-size: 14px; } th, td { padding: 8px 6px; } }
+</style>
+
+<div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
+Step 1: <a href="/field-notes/should-we-use-ai.html">Start with a people commitment</a><br>
+Step 2: <a href="/field-notes/break-down-the-work.html">Break down the work</a><br>
+Step 3: <a href="/field-notes/find-the-balance-point.html">(Re)design the work</a><br>
+Step 4: Identify the skills that stay human (you're here)<br>
+Step 5: <a href="/field-notes/mind-the-gap.html">Mind the gap</a></div>
+
+In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI" (December 11, 2026), we set out to answer four questions:
+
+<div class="questions" markdown="1">
+
+- What should people do?
+- What should AI do?
+- What does that mean for our workforce plan?
+- And how do we earn the adoption?
+
+</div>
+
+We answered them in five steps, one role at a time.
+
+[Step 3](/field-notes/find-the-balance-point.html) rebuilt the job and made it one worth doing. This is step 4: identify the skills that stay human. In the workshop, steps 4 and 5 were the homework.
+
+Here's where the redesign connects to people. Can the people you have today do the new job? That's the start of your workforce plan, and it begins with the skills the work needs. Four moves:
+
+## 1. Update the job description
+
+Rewrite the job description around its outputs and the tasks that stayed human.
+
+Rewriting it isn't enough on its own. When companies dropped degree requirements from job postings, fewer than 1 in 700 hires actually changed, because hiring habits didn't. The new description has to change how people hire, train and promote, not just what the posting says.
+
+## 2. Agree on a skills language
+
+Pick a skills taxonomy so everyone across the organization talks about skills the same way. O*NET's is free and open. Lightcast, ESCO in Europe and SFIA for IT roles are other options, and your HR system may have one built in.
+
+Whichever you pick, be consistent. The best taxonomy is the one your managers will actually use.
+
+## 3. Map each task to the skills it needs
+
+An expert, or an AI tool, maps each task that stayed human to the skills it requires.
+
+I built a free prompt for this: the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Give it the current job description and the redesigned one. It uses O*NET by default, and you can switch it to your own taxonomy. It returns the top skills for the role, the level the job needs today and after the redesign, and ideas for closing the gap.
+
+Take your company's name off the job descriptions, never use employee names, and never put pay data into a tool unless you know exactly where the data goes.
+
+## 4. Set the proficiency level
+
+The same skill shows up at very different levels. Take writing. O*NET's scale runs from writing down a guest's order (level 2) to an email to staff outlining new directives (level 4) to a novel for publication (level 6). Same skill, three very different jobs, and three very different paychecks.
+
+For each skill, set the level the redesigned job needs. O*NET rates every skill in every occupation by importance and level, which gives you a starting point.
+
+One more check from my comp seat: when the job description changes, re-check the FLSA classification. If the judgment part of the job moved to AI, it may not be exempt anymore.
+
+## Your turn
+
+Take the role you redesigned in step 3. Update its job description, then run the current and new descriptions through the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Check whether the proficiency levels it suggests match what the work really needs.
+
+## Next
+
+You now know what the job needs: the demand side. [Step 5](/field-notes/mind-the-gap.html) compares it with what your people have today, and answers the four questions.
+
+## Sources
+
+Harvard Business School and Burning Glass Institute (2024), "Skills-Based Hiring: The Long Road from Pronouncements to Practice." O*NET OnLine, U.S. Department of Labor: skills with importance and level ratings for every occupation.
