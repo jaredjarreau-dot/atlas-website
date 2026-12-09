@@ -39,9 +39,9 @@ In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Rol
 
 We answered them in five steps, one role at a time.
 
-[Step 4](/field-notes/identify-the-skills.html) mapped the skills the redesigned job needs. This is step 5: mind the gap. Then we answer the four questions.
+[Step 4](/field-notes/identify-the-skills.html) mapped the skills the redesigned job needs. This is step 5: mind the gap, and decide who closes it. Then we answer the four questions.
 
-## Supply and demand
+## Mind the gap: supply, demand and who closes it
 
 The new job is the demand. Your people are the supply. Comparing the two tells you what to do next: retrain, hire, outsource, or bring in a consultant or temporary help while you build the skills in house.
 
@@ -60,17 +60,7 @@ Three things to keep in mind:
 - **Build from the skills next door.** In a Harvard Business School experiment, people from neighboring roles who used AI nearly matched the experts; people from far-off fields didn't. AI can provide the map, but someone still has to walk the terrain.
 - **Run a reality check on the balance.** Does the redesign plan from step 3 still hold up now that you can see the skills gap? If the gap is large and the timeline is short, a task may need to sit closer to the person for now.
 
-This is a cycle, not a project. AI keeps changing, so you'll rerun it.
-
-## How much effort should a redesign get?
-
-As big or as small, as rigorous or as quick, as you make it. Ask: will this workflow change again in six months, or in six years? If the change is big and lasting, be deliberate; you might even score it like a point-factor job evaluation. If not, run it through the steps quickly and decide.
-
-Start small. Pick one workflow or one job, break it down, build it back up, identify the skills and put together a plan. Once you've done one, you have momentum. Then the next one, and the next.
-
-## Who's involved?
-
-You could do it all yourself. I'm sure you've got the time. Here's who to involve instead; use it like a RACI, or whatever accountability guide you prefer.
+**Who closes the gap?** You could do it all yourself. I'm sure you've got the time. Closing the gap, and the redesign behind it, takes the whole team. Use this like a RACI, or whatever accountability guide you prefer.
 
 | Who | Role | What they do |
 |---|---|---|
@@ -83,6 +73,15 @@ You could do it all yourself. I'm sure you've got the time. Here's who to involv
 **HR doesn't (re)design the jobs. HR makes sure the (re)design is well managed and gives managers the tools.** Your employees know the processes best, and they already have ideas. Leaving them out is a tell that someone is managing by fear.
 
 That's how you earn the adoption.
+
+This is a cycle, not a project. AI keeps changing, so you'll rerun it.
+
+## How much effort should a redesign get?
+
+As big or as small, as rigorous or as quick, as you make it. Ask: will this workflow change again in six months, or in six years? If the change is big and lasting, be deliberate; you might even score it like a point-factor job evaluation. If not, run it through the steps quickly and decide.
+
+Start small. Pick one workflow or one job, break it down, build it back up, identify the skills and put together a plan. Once you've done one, you have momentum. Then the next one, and the next.
+
 
 ## The four questions, answered
 
@@ -100,8 +99,6 @@ AI has the greatest payoff when you redesign the work. When McKinsey looked at 2
 It isn't a get-rich-quick scheme. It takes effort and time, and it's a moving target, which makes it hard. But things that are hard to do are usually worth doing.
 
 And if your organization wants to stay fully human, these principles still work: set every task to Practitioner. Designing a compelling job, counting the cost, managing the risk and getting the process basics right apply to every workflow. They applied in 1980, when Dolly sang about working 9 to 5, and they apply today.
-
-Thank you to Visual Workforce for sponsoring the session, to StartUp Virginia for hosting, and to AI Ready RVA for bringing the HR Cohort together.
 
 ## Sources
 
