@@ -36,7 +36,7 @@ So "should we use AI?" is an incomplete question. The better questions are these
 - What does that mean for our workforce plan?
 - And how do we earn the adoption?
 
-This series walks through a five-step method for answering them, one role at a time. It's the workshop I ran for the AI Ready RVA HR Cohort on December 11, 2026. This part covers the first two steps.
+This series walks through a five-step method for answering them, one role at a time. It's the method I shared at the AI Ready RVA workshop "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI," December 11, 2026. This part covers the first two steps.
 
 | Step | What you do |
 |---|---|
