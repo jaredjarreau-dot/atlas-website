@@ -43,7 +43,7 @@ We answered them in five steps, one role at a time.
 
 [Step 1](/field-notes/should-we-use-ai.html) made the people commitment. This is step 2: break down the work.
 
-## What's in a job?
+## Start at the foundation: what is a job?
 
 There are official definitions of a job, and plenty of opinions. Here's mine: **a job is accountability for outcomes, using workflows and tasks to get there.**
 
@@ -58,13 +58,13 @@ There are official definitions of a job, and plenty of opinions. Here's mine: **
 
 ## Break it down: outputs, inputs, then tasks
 
-To redesign a role, it helps to know where you are today. So first, break one workflow into its parts, in this order:
+To redesign a role, it is essential to know where you are today. So first, break one workflow into its parts, in this order:
 
 1. **Outputs.** What does the workflow deliver? For the coordinator's sourcing workflow: a slate of three qualified candidates.
 2. **Inputs.** What does each output need? The requisition, the hiring manager's intake notes, and applicant data in the applicant tracking system and LinkedIn.
 3. **Tasks.** What connects the two, as the work is done today? Source, screen, schedule.
 
-Starting from the output keeps you honest. If you start from the task list, you tend to describe everything people do instead of what the workflow is for.
+Starting from the output keeps you honest. If you start from the task list, you tend to describe everything people do instead of what the workflow is for. The map can be exhaustive or simple, but everything else in this series builds on it.
 
 ## Don't bring AI in yet
 
@@ -72,19 +72,12 @@ This step is about the current process, not the AI redesign. It's tempting to ju
 
 A Harvard working paper used data from Jellyfish, an engineering analytics platform, covering 655 companies that gave developers AI coding tools. Developers wrote about a third more code, but finished software didn't move, because the new code piled up waiting for review. They sped up one step without seeing the whole workflow, so the bottleneck just moved.
 
-If you've heard "we rolled out AI and nothing changed," that's usually why. Map the whole workflow first.
+If you've heard "we rolled out AI and nothing changed," that's usually why. And this is why we map the whole workflow first.
 
 ## Where to start
 
 - **Start small,** where there's real pain, like constant rework, but the stakes are relatively low.
 - **Find a willing manager,** someone who likes process improvement. They'll be your biggest cheerleader when the workflow gets fixed.
-- **Go one level up when you're ready.** In a full engagement, I'd start with a sub-function, like Total Rewards, rather than one role. For learning the method, one role and one workflow is plenty.
-
-## Putting it to work
-
-Pick one workflow from one job; you don't need to cover the whole job. Lay it out with the outputs on the right, the inputs on the left and today's tasks in the middle.
-
-Leave AI out of it for now. This is the work as it's done today. The map can be exhaustive or simple, but everything else builds on it.
 
 ## Next
 
