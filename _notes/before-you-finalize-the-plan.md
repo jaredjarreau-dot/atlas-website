@@ -23,9 +23,9 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 
 <div class="series"><strong>Free tool: the AI Redesign Cost Ledger and Risk Check.</strong> <a href="/downloads/AI_Redesign_Cost_Ledger_and_Risk_Check.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year cost ledger at unsubsidized prices, with a worked example, and a traffic-light risk check that tells you the most AI a task can have.</div>
 
-Before an AI redesign goes live, it has to answer two questions: what's the all-in cost, at our volume, and what happens if, or when, it goes wrong? Your colleagues in accounting and risk management answer questions like these every day, so partner closely with them.
+Before an AI redesign goes live, it has to answer three questions. What's the all-in cost, at our volume? What happens if, or when, it goes wrong? And can people absorb this much change, this fast? Your colleagues in accounting, risk management and HR answer questions like these every day, so partner closely with them.
 
-This page and the free workbook adapt two of their standard tools to a role (re)design. The cost ledger is the multi-year view finance uses to weigh any investment. The risk check works like the risk matrix a risk team uses to rank organizational risk, applied to a single task. A task's balance point is a draft until it holds up under both. If it doesn't, move it one level closer to the person and run the numbers again.
+This page and the free workbook adapt two of their standard tools to a role (re)design. The cost ledger is the multi-year view finance uses to weigh any investment. The risk check works like the risk matrix a risk team uses to rank organizational risk, applied to a single task. The change readiness check is a short list to work through with HR or your change management lead. A task's balance point is a draft until it holds up under all three. If it doesn't, move it one level closer to the person and run the numbers again.
 
 **A note on rigor.** This is a deliberately simplified version, built for a first pass on one role. Your finance and risk partners may already have, or want, a more rigorous tool: a full business case with payback and net present value, or your enterprise risk register and its scoring method. Where they do, use theirs, and use this to start the conversation.
 
@@ -83,6 +83,26 @@ Are we compliant? Do we still have the skills in house to fix it? Can we get bac
 </div>
 
 This is a checklist, not legal advice. For anything that touches hiring, pay or accommodation decisions, bring in your employment counsel before go-live.
+
+## Change readiness: can people absorb this much change, this fast?
+
+A plan can pass on cost and risk and still fail on adoption. Too much change, too quickly, is one of the most common reasons a redesign doesn't stick. This check isn't in the workbook yet; work through it with your HR or change management partner.
+
+<div class="check" markdown="1">
+
+**Checklist**
+
+- **Other change underway.** How many workflows, systems or reorganizations is the same team absorbing right now?
+- **The size of the jump.** Is a task moving one level on the balance, or several at once? Phase the big jumps.
+- **Manager capacity.** Do the managers leading the change have the time, the training and the tools?
+- **Time to learn.** Is there time to practice the new way before the old way goes away?
+- **Voice.** Have the people doing the work shaped the change and tested it?
+- **What's in it for them.** Can you say what changes for employees, and what they gain? See [step 1](/field-notes/should-we-use-ai.html).
+- **Real adoption.** How will you know people are using the new way, not working around it?
+
+</div>
+
+If a task fails this check, keep its balance point and change the pace.
 
 *Shared at the AI Ready RVA workshop "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI," December 11, 2026.*
 
