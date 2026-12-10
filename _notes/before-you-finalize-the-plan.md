@@ -1,12 +1,12 @@
 ---
 title: "The Cost Ledger and Risk Check: Finance and Risk Tools for AI Role Redesign"
-seo_title: "AI Redesign Cost Ledger and Risk Check (Free Download)"
+seo_title: "AI Redesign Cost Ledger and Risk Check (Open-Source Excel Tool)"
 slug: before-you-finalize-the-plan
 date: 2026-12-11
 order: 3
-summary: "A free Excel tool that borrows from finance, risk and change management: a three-year cost ledger at unsubsidized prices, a risk check that tells you the most AI a task can have, and a change readiness check."
-seo_description: "Free Excel tool: a three-year AI cost ledger at unsubsidized prices and a risk and governance check for any AI job redesign, adapted from standard finance and risk management practice."
-series: "Redesigning Roles: Free Tool for Step 3"
+summary: "An open-source Excel tool that borrows from finance, risk and change management: a three-year cost ledger at unsubsidized prices, a risk check that tells you the most AI a task can have, and a change readiness check."
+seo_description: "Open-source Excel tool: a three-year AI cost ledger at unsubsidized prices and a risk and governance check for any AI job redesign, adapted from standard finance and risk management practice."
+series: "Redesigning Roles: Open-Source Tool"
 ---
 
 <style>
@@ -22,11 +22,11 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 .sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
-<div class="series"><strong>Free tool: the AI Redesign Cost Ledger and Risk Check.</strong> <a href="/downloads/AI_Redesign_Cost_Ledger_and_Risk_Check.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year cost ledger at unsubsidized prices, with a worked example, a traffic-light risk check that tells you the most AI a task can have, and a change readiness check.</div>
+<div class="series"><strong>Open-source tool: the AI Redesign Cost Ledger and Risk Check.</strong> <a href="/downloads/AI_Redesign_Cost_Ledger_and_Risk_Check.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year cost ledger at unsubsidized prices, with a worked example, a traffic-light risk check that tells you the most AI a task can have, and a change readiness check.</div>
 
 Before an AI redesign goes live, it has to answer three questions. What's the all-in cost, at our volume? What happens if, or when, it goes wrong? And can people absorb this much change, this fast? Your colleagues in accounting, risk management and HR answer questions like these every day, so partner closely with them.
 
-This page and the free workbook adapt two of their standard tools to a role (re)design. The cost ledger is the multi-year view finance uses to weigh any investment. The risk check works like the risk matrix a risk team uses to rank organizational risk, applied to a single task. The change readiness check is a short list to work through with HR or your change management lead. A task's balance point is a draft until it holds up under all three. If it doesn't, move it one level closer to the person and run the numbers again.
+This page and the open-source workbook adapt two of their standard tools to a role (re)design. The cost ledger is the multi-year view finance uses to weigh any investment. The risk check works like the risk matrix a risk team uses to rank organizational risk, applied to a single task. The change readiness check is a short list to work through with HR or your change management lead. A task's balance point is a draft until it holds up under all three. If it doesn't, move it one level closer to the person and run the numbers again.
 
 **A note on rigor.** This is a deliberately simplified version, built for a first pass on one role. Your finance and risk partners may already have, or want, a more rigorous tool: a full business case with payback and net present value, or your enterprise risk register and its scoring method. Where they do, use theirs, and use this to start the conversation.
 

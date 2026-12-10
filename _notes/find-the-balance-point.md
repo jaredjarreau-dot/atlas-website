@@ -4,11 +4,11 @@ seo_title: "AI Job Redesign, Step 3: Find the Human-AI Balance Point"
 slug: find-the-balance-point
 date: 2026-12-11
 order: 6
-summary: "Step 3 of 5, where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three bosses every plan has to beat, and what fills the freed-up time."
+summary: "Step 3 of 5, where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three-headed boss every plan has to beat, and what fills the freed-up time."
 seo_description: "Where you earn an AI job redesign: what makes a job worth doing, six levels of human-AI balance, a decision tree for each task, cost and risk checks, and the freed-up time. Step 3 of 5."
 series: "Redesigning Roles: Step 3 of 5"
 card_title: "(Re)design the Work"
-card_summary: "Where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three bosses every plan has to beat, and what fills the freed-up time."
+card_summary: "Where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three-headed boss every plan has to beat, and what fills the freed-up time."
 ---
 
 <style>
@@ -136,21 +136,21 @@ And if the team isn't ready for any of it? Then every task stops at Operator for
 
 ## 4. The boss fight
 
-Every good game ends with a boss fight, and this one has three bosses. A balance point is a draft until it beats all three.
+Every good game ends with a boss fight, and this one is a three-headed hydra. A balance point is a draft until it beats all three heads. Beat one or two and the plan still loses.
 
-**Boss one, economics: what's the all-in cost, at our volume?** This is the big one everyone sees coming. We know what people cost and how long the work takes, so we can do that math. We know what AI costs too, but today's prices are probably subsidized, so do the math at unsubsidized prices. Add data cleanup (people are good with messy, unstructured data; AI is getting better, but it's still not great at it), the time to review the output, and getting people ready. And volume matters: something that happens five times a year rarely pays for an agent; something that happens 500 times a week might.
+**Head one, economics: what's the all-in cost, at our volume?** This is the one everyone sees coming. We know what people cost and how long the work takes, so we can do that math. We know what AI costs too, but today's prices are probably subsidized, so do the math at unsubsidized prices. Add data cleanup (people are good with messy, unstructured data; AI is getting better, but it's still not great at it), the time to review the output, and getting people ready. And volume matters: something that happens five times a year rarely pays for an agent; something that happens 500 times a week might.
 
-**Boss two, risk and governance: what happens if, or when, it goes wrong?** This is the little one everyone underestimates, until he wrecks the castle. Are we compliant? Do we still have the skills in house to fix it? Can we get back up in a day, or an hour? How big is the hit, in reputation and in cash?
+**Head two, risk and governance: what happens if, or when, it goes wrong?** This is the one everyone underestimates, until it wrecks the castle. Are we compliant? Do we still have the skills in house to fix it? Can we get back up in a day, or an hour? How big is the hit, in reputation and in cash?
 
-**Boss three, change: can people absorb this much change, this fast?** Think of the Thwomp, the stone block that crashes down if you rush underneath it but lets you pass if you time your move. A redesign can win on cost and risk and still lose here. Count how many workflows are changing for the same team at once. Check that managers have the time and tools to lead it. And phase the big jumps, one level at a time. If a task loses this fight, don't change its balance point; change the pace.
+**Head three, change management: can people absorb this much change, this fast?** A redesign can win on cost and risk and still lose here. Count how many workflows are changing for the same team at once. Get executive support, equip the managers who will lead it, then pilot and adjust before you scale: overlapping steps, not all at once. And phase the big jumps, one level at a time. If a task loses here, don't change its balance point; change the pace.
 
 If a task loses on cost or risk, revisit its balance point. Before anything goes live, test it: run the new workflow alongside the old one, check the outputs, then let it run.
 
-The free [Cost Ledger and Risk Check](/field-notes/before-you-finalize-the-plan.html) has a simplified three-year cost ledger with a worked example, the full risk checklist and a change readiness checklist, to take to your finance, risk and HR partners.
+The open-source [Cost Ledger and Risk Check](/field-notes/before-you-finalize-the-plan.html) has a simplified three-year cost ledger with a worked example, the full risk checklist and a change readiness checklist, to take to your finance, risk and HR partners.
 
 ## 5. A day in the life, redesigned
 
-You've balanced the tasks and beaten the bosses. This last stop decides whether you gain anything at all.
+You've balanced the tasks and beaten the hydra. This last stop decides whether you gain anything at all.
 
 In Asana's survey of knowledge workers, 58% of the day goes to work about work: email, meetings, approvals, status updates. A third goes to the skilled work people were hired for, and under 10% to strategy.
 

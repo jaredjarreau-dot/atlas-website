@@ -75,7 +75,7 @@ For each skill, set the level the redesigned job needs. O*NET rates every skill 
 
 An expert, or an AI tool, maps each task that stayed human to the skills it requires.
 
-I built a free prompt for this: the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Give it the current job description and the redesigned one. It uses O*NET by default, and you can switch it to your own taxonomy. It returns the top skills for the role, the level the job needs today and after the redesign, and ideas for closing the gap. Check the levels it suggests against the ones you set in step 3.
+I built an open-source prompt for this: the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Give it the current job description and the redesigned one. It uses O*NET by default, and you can switch it to your own taxonomy. It returns the top skills for the role, the level the job needs today and after the redesign, and ideas for closing the gap. Check the levels it suggests against the ones you set in step 3.
 
 ## Next
 

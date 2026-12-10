@@ -4,9 +4,9 @@ seo_title: "Workflow Redesign Prompt for AI Job Redesign"
 slug: workflow-redesign-prompt
 date: 2026-12-11
 order: 2
-summary: "A free, copy-and-paste AI prompt: give it a workflow's inputs and output, and it proposes a simpler route, flags tasks to cut, finds where the work waits, and suggests how much AI each task should get."
-seo_description: "A free AI prompt that proposes a simpler workflow from its inputs and output, flags tasks to cut, and suggests how much AI each task should get."
-series: "Redesigning Roles: Free Prompt for Step 3"
+summary: "An open-source, copy-and-paste AI prompt: give it a workflow's inputs and output, and it proposes a simpler route, flags tasks to cut, finds where the work waits, and suggests how much AI each task should get."
+seo_description: "An open-source AI prompt that proposes a simpler workflow from its inputs and output, flags tasks to cut, and suggests how much AI each task should get."
+series: "Redesigning Roles: Open-Source Prompt"
 ---
 
 This prompt gives an AI tool a workflow's inputs and its output, without today's workflow, and asks for a novel way to get there. It labels today's steps by the value they add, flags what to cut, and suggests how much AI each task in the new route should get, using the six levels from the [Find the Balance Point](/field-notes/find-the-balance-point.html) decision tree. It then checks each AI task against the tools you already have, such as Microsoft 365 Copilot, and marks it ready, needing setup, or a gap. It also finds where the work waits (approvals, handoffs, meetings), sets standards for what the AI should produce, draws a simple text flow map, compares today with the redesign in a table, and checks what the change does to the job itself. Paste it into any AI chat tool and replace the [brackets] with your own content.
@@ -94,6 +94,6 @@ This prompt gives you a brainstorm, not a decision. You're still accountable for
 
 ## What comes next
 
-Once the workflow is redesigned, map the skills the new role needs with the free [Skills Gap Prompt](/field-notes/skills-gap-prompt.html).
+Once the workflow is redesigned, map the skills the new role needs with the open-source [Skills Gap Prompt](/field-notes/skills-gap-prompt.html).
 
 *Shared at the AI Ready RVA workshop "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI," December 11, 2026.*

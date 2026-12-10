@@ -4,9 +4,9 @@ seo_title: "The Skills Gap Prompt for Redesigned Roles"
 slug: skills-gap-prompt
 date: 2026-12-11
 order: 1
-summary: "A free, copy-and-paste AI prompt that compares a current job description with the redesigned role, shows the skills gap, and suggests how to develop the people in the role today."
-seo_description: "A free, copy-and-paste AI prompt that compares a current job with the redesigned role, shows the skills gap, and suggests how to develop your people."
-series: "Redesigning Roles: Free Prompt for Steps 4 and 5"
+summary: "An open-source, copy-and-paste AI prompt that compares a current job description with the redesigned role, shows the skills gap, and suggests how to develop the people in the role today."
+seo_description: "An open-source, copy-and-paste AI prompt that compares a current job with the redesigned role, shows the skills gap, and suggests how to develop your people."
+series: "Redesigning Roles: Open-Source Prompt"
 ---
 
 This prompt compares a current job description with the redesigned version of the role. It identifies the skills and proficiency levels the new role needs, shows the gap, and suggests ways to develop the people in the role today. Paste it into any AI chat tool and replace the [brackets] with your own content.
