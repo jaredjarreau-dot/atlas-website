@@ -1292,6 +1292,14 @@ a {
     letter-spacing: 0.5px;
 }
 
+.fn-article-meta a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+}
+
+.fn-article-meta a:hover { color: #fff; }
+
 .fn-article-body {
     max-width: 760px;
     margin: 0 auto;

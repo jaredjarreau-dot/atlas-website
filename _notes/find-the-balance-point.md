@@ -36,20 +36,7 @@ Step 3: (Re)design the work (you're here)<br>
 Step 4: <a href="/field-notes/identify-the-skills.html">Identify the skills that stay human</a><br>
 Step 5: <a href="/field-notes/mind-the-gap.html">Mind the gap</a></div>
 
-In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI" (December 11, 2026), we set out to answer four questions:
-
-<div class="questions" markdown="1">
-
-- What should people do?
-- What should AI do?
-- What does that mean for our workforce plan?
-- And how do we earn AI adoption?
-
-</div>
-
-We answered them in five steps, one role at a time.
-
-[Step 2](/field-notes/break-down-the-work.html) broke one workflow into outputs, inputs and today's tasks. This is step 3: (re)design the work. It's the longest step, and it's where you earn the redesign. Five stops:
+This series comes from my AI Ready RVA talk, "What a Way to Make a Living" (December 11, 2026). [Step 2](/field-notes/break-down-the-work.html) broke one workflow into outputs, inputs and today's tasks. This is step 3: (re)design the work. It's the longest step, and it's where you earn the redesign. Five stops:
 
 1. **Back to basics:** what makes a job worth doing.
 2. **The human-AI balance:** six levels, from AI on its own to no AI at all.
@@ -59,7 +46,7 @@ We answered them in five steps, one role at a time.
 
 ## 1. Back to basics: what makes a job worth doing?
 
-Before you rebuild anything, get back to basics. About 50 years of work design research boils down to six things that make a job compelling: the kind someone wants to do, and stays engaged in. That isn't just good for the person. Engaged people who stay, keep learning and own their results are what create the most value for the organization over the long run. So treat these six as the design criteria for every job and workflow you redesign.
+Before you rebuild anything, get back to basics. About 50 years of work design research boils down to six things that make a job compelling: the kind someone wants to do, and stays engaged in. It pays off for the organization too. Engaged people who stay, keep learning and own their results create the most value over the long run. So treat these six as the design criteria for every job and workflow you redesign.
 
 | What makes it worth doing | AI used irresponsibly | AI used responsibly |
 |---|---|---|
@@ -81,17 +68,17 @@ This is the framework we'll use to answer the first two questions: what should p
 ![Six levels from Observer, where AI runs on its own, to Practitioner, where the person does the work](/images/balance-point/balance-point-levels.jpg)
 <p class="caption">As you move right, AI's share shrinks and the person's share grows.</p>
 
-Stanford researchers asked 1,500 workers in 104 occupations how much AI they actually want. In almost half the occupations, the top answer was an equal partnership: the middle of this scale, not the edges.
+Stanford researchers asked 1,500 workers in 104 occupations how much AI they actually want. In almost half the occupations, the top answer was an equal partnership: the middle of this scale.
 
 Whatever level you pick, the accountability doesn't move. Someone still owns the work.
 
 ## 3. Find the balance point
 
-Now put the scale to work, in two moves: let AI propose a new route for the workflow, then run each task through a decision tree. The first move starts with a board game.
+Now put the scale to work. Start by letting AI propose a new route for the workflow. A board game shows why.
 
 In 2016, Google DeepMind's AlphaGo played world champion Lee Sedol at Go. In game two, AlphaGo played Move 37, a move it estimated a human expert would make about once in 10,000 tries. It went against centuries of conventional teaching, and it won the game. Two games later, Lee Sedol answered with Move 78, a move AlphaGo gave the same odds, and won that game. Since AI arrived, human Go players have made better and more original moves, taking the game to a higher level.
 
-Your workflow isn't Go. Go has a clear goal, fixed rules and millions of practice games, which is why a person still judges the route. But the lesson carries over: give your AI tool only the inputs and the output, tell it to ignore how you do the work today, and ask it to design the route. It may come back with something against conventional wisdom. That's the point. The redesign is still yours to own, not the AI's. You're the domain expert, and this gives you a new way to look at the process: take what it suggests and push it further. The free [Workflow Redesign Prompt](/field-notes/workflow-redesign-prompt.html) does exactly this.
+Your workflow isn't Go. Go has a clear goal, fixed rules and millions of practice games, which is why a person still judges the route. But the lesson carries over: give your AI tool only the inputs and the output, tell it to ignore how you do the work today, and ask it to design the route. It may come back with something against conventional wisdom. That's the point. The redesign is still yours to own. You're the domain expert, and this gives you a new way to look at the process: take what it suggests and push it further. The free [Workflow Redesign Prompt](/field-notes/workflow-redesign-prompt.html) does exactly this.
 
 **Then run each task through the decision tree.** With a proposed workflow next to today's, take each task in the new one through these questions.
 
@@ -113,7 +100,7 @@ Question 1 is where Air Canada got caught. In 2024, its website chatbot promised
 
 Why does this framework start with Observer, where AI runs the task and a person monitors? To see the full range of options, and to show where people add the most. Starting from today's workflow, it's natural to make small changes and stop. Starting from the other end, each step back toward the person names what people bring: judgment, know-how, relationships.
 
-Where you start the analysis isn't where you start the change. The tree shows the destination, not the pace. Moving a task from Practitioner to Observer overnight is a lot of change at once, and too much change too quickly is how adoption fails. Slow and steady is a proven way to win the race.
+The tree shows where a task could end up. How fast it gets there is a separate decision. Moving a task from Practitioner to Observer overnight is a lot of change at once, and too much change too quickly is how adoption fails. Slow and steady is a proven way to win the race.
 
 **One workflow, five balance points.** For the recruiting coordinator's sourcing work (illustrations, not recommendations; your answers depend on your tools, volume and risk):
 
@@ -133,7 +120,7 @@ Finding the balance point is only the first step. You can't redesign the workflo
 
 **Head two, risk and governance: what happens if, or when, it goes wrong?** This is the one everyone underestimates, until it wrecks the castle. Are we compliant? Do we still have the skills in house to fix it? Can we get back up in a day, or an hour? How big is the hit, in reputation and in cash?
 
-**Head three, change management: can the organization absorb this much change, this fast?** A redesign can win on cost and risk and still lose here. Count how many workflows are changing for the same team at once. Get executive support, equip the managers who will lead it, then pilot and adjust before you scale: overlapping steps, not all at once. And phase the big jumps, one level at a time. If a task loses here, don't change its balance point; change the pace.
+**Head three, change management: can the organization absorb this much change, this fast?** A redesign can win on cost and risk and still lose here. Count how many workflows are changing for the same team at once. Get executive support, equip the managers who will lead it, then pilot and adjust before you scale, in overlapping steps. And phase the big jumps, one level at a time. If a task loses here, don't change its balance point; change the pace.
 
 If a task loses on cost or risk, revisit its balance point. Before anything goes live, test it: run the new workflow alongside the old one, check the outputs, then let it run.
 
@@ -152,19 +139,9 @@ AI is the same. Swap it in and the day doesn't change. Redesign the work and it 
 1. **Find the wasted time.** AI can draft the offer letter in five minutes, but if it still needs three signatures and waits for Tuesday's comp meeting, you saved five minutes, not two weeks. Approve by exception: inside the pre-approved range, it goes straight through. Same for meetings: if a meeting exists to share status, maybe a summary replaces it. Keep meetings for decisions and relationships.
 2. **Limit AI slop.** AI makes output cheap, so we get more of it. Ask a question, get back 100 pages. Nobody reads it, so it gets summarized, and soon we're reading summaries of summaries. In a 2025 survey, 40% of U.S. desk workers had received this kind of "workslop" in the past month, and each piece took about two hours to deal with. Set rules up front for what AI output should look like, ask for less, and remember that the sender owns what they send.
 
-A tangent worth taking: the anthropologist David Graeber's 2018 book *Bullshit Jobs* argued that a lot of work exists mainly to look like work: the box-tickers, the status reports nobody reads, the meetings about meetings. He opened with a 2015 YouGov poll in which 37% of British workers said their job didn't make a meaningful contribution to the world. Later studies found that share much lower, but anyone who has sat through the meeting about the next meeting knows the feeling. AI makes that kind of work cheaper to produce, so it can grow instead of shrink. The redesign is your chance to ask, for every recurring report and meeting, whether it adds value to the output, just as the tree asks of every task.
+A tangent worth taking: the anthropologist David Graeber's 2018 book *Bullshit Jobs* argued that a lot of work exists mainly to look like work: the box-tickers, the status reports nobody reads, the meetings about meetings. He opened with a 2015 YouGov poll in which 37% of British workers said their job didn't make a meaningful contribution to the world. Later studies found that share much lower, but anyone who has sat through the meeting about the next meeting knows the feeling. AI makes that kind of work cheaper to produce, so there may soon be more of it. The redesign is your chance to ask, for every recurring report and meeting, whether it adds value to the output, just as the tree asks of every task.
 
-Then decide what fills the freed-up time: the backlog, the hard cases and exceptions, reviewing and owning the AI's output, customers and colleagues, learning and coaching, or time given back to the people doing the work, like a shorter week, as a real way to share the gains. Check the result against the six basics from stop 1.
-
-**Be intentional about what goes back into the job, or the inbox will decide for you.**
-
-## Recap: how you earned the redesign
-
-1. You set design criteria: the six things that make a job worth doing.
-2. You placed each task on the human-AI balance, not a yes-or-no.
-3. You let AI propose a novel route, then ran every task through the tree, cutting what doesn't add value.
-4. You checked the plan against the all-in cost, the risk and the pace of change, and tested it before go-live.
-5. You found the wasted time and decided where the freed-up time goes, instead of letting the inbox decide.
+Then decide what fills the freed-up time: the backlog, the hard cases and exceptions, reviewing and owning the AI's output, customers and colleagues, learning and coaching, or time given back to the people doing the work, like a shorter week, as a real way to share the gains. Check the result against the six basics from stop 1. Be intentional about what goes back into the job, or the inbox will decide for you.
 
 ## Next
 

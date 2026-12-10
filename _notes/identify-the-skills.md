@@ -36,22 +36,9 @@ Step 3: <a href="/field-notes/find-the-balance-point.html">(Re)design the work</
 Step 4: Identify the skills that stay human (you're here)<br>
 Step 5: <a href="/field-notes/mind-the-gap.html">Mind the gap</a></div>
 
-In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI" (December 11, 2026), we set out to answer four questions:
+This series comes from my AI Ready RVA talk, "What a Way to Make a Living" (December 11, 2026). [Step 3](/field-notes/find-the-balance-point.html) rebuilt the job and made it one worth doing. This is step 4: identify the skills that stay human.
 
-<div class="questions" markdown="1">
-
-- What should people do?
-- What should AI do?
-- What does that mean for our workforce plan?
-- And how do we earn AI adoption?
-
-</div>
-
-We answered them in five steps, one role at a time.
-
-[Step 3](/field-notes/find-the-balance-point.html) rebuilt the job and made it one worth doing. This is step 4: identify the skills that stay human.
-
-Here's where the redesign connects to people. Can the people you have today do the new job? That's the start of your workforce plan, and it begins with the skills the work needs. Four moves:
+Now the redesign connects to people. Can the people you have today do the new job? That's the start of your workforce plan, and it begins with the skills the work needs. Four moves:
 
 ## 1. Update the job description
 

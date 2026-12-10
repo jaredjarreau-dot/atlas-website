@@ -63,7 +63,7 @@ Each of those stories is really about one question: how many people can AI repla
 
 Organizations seem to be moving in one of three directions, and each is a bet on how AI will play out.
 
-**Bet one: AI will do the work, so people won't matter much.** Klarna's CEO put it plainly in December 2024: "AI can already do all of the jobs that we, as humans, do." Picture this bet as an upside-down pyramid. It leads with the finances: cut people to fund AI, then mandate adoption. It runs on fear, intended or not, and the whole thing balances on a tiny point: AI first, people last. Within months, Klarna was bringing people back. The idea hasn't gone away; they just weren't ready. They started with the cost, and the work said no.
+**Bet one: AI will do the work, so people won't matter much.** Klarna's CEO was blunt in December 2024: "AI can already do all of the jobs that we, as humans, do." Picture this bet as an upside-down pyramid. It leads with the finances: cut people to fund AI, then mandate adoption. It runs on fear, intended or not, and the whole thing balances on a tiny point: AI first, people last. Within months, Klarna was bringing people back. The idea hasn't gone away; they just weren't ready. They started with the cost, and the work said no.
 
 **Bet two: people using AI responsibly will outperform everyone else, so keeping them is the investment.** This pyramid sits right side up. The foundation is a people commitment, written into your employee value proposition. Trust grows on that foundation, adoption grows from trust, and the return sits on top. IKEA is the example I use: when its bot took on about half of the routine customer questions, IKEA reskilled about 8,500 people, many into a new remote interior design service.
 
@@ -87,7 +87,7 @@ Ford's fix was pay. In January 1914, he announced the $5 day: from about $2.34 f
 
 Ford had a technology plan. Until the $5 day, he didn't have an adoption plan.
 
-Some companies are writing adoption plans today. Shopify's CEO made AI use "a baseline expectation" for everyone, executives included, and added it to performance reviews. Before a team asks for more headcount, it has to show why AI can't do the work. That plan starts with the work, not the cut, and it's clear about what Shopify expects from its people. The next question is what its people get back.
+Some companies are writing adoption plans today. Shopify's CEO made AI use "a baseline expectation" for everyone, executives included, and added it to performance reviews. Before a team asks for more headcount, it has to show why AI can't do the work. That plan starts with the work, and it's clear about what Shopify expects from its people. The next question is what its people get back.
 
 ## What's in it for me?
 
@@ -108,7 +108,7 @@ Profit sharing was Ford's answer. Yours might be different. A sample menu to con
 - **Voice:** involve the people who do the work in the redesign.
 - **Recognition,** and how managers are sized and paid.
 
-**Align the incentives, earn the adoption.**
+Align the incentives, and you earn the adoption.
 
 ## Make it make $ense
 

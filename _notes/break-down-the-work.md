@@ -36,20 +36,7 @@ Step 3: <a href="/field-notes/find-the-balance-point.html">(Re)design the work</
 Step 4: <a href="/field-notes/identify-the-skills.html">Identify the skills that stay human</a><br>
 Step 5: <a href="/field-notes/mind-the-gap.html">Mind the gap</a></div>
 
-In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI" (December 11, 2026), we set out to answer four questions:
-
-<div class="questions" markdown="1">
-
-- What should people do?
-- What should AI do?
-- What does that mean for our workforce plan?
-- And how do we earn AI adoption?
-
-</div>
-
-We answered them in five steps, one role at a time.
-
-[Step 1](/field-notes/should-we-use-ai.html) made the people commitment. This is step 2: break down the work.
+This series comes from my AI Ready RVA talk, "What a Way to Make a Living" (December 11, 2026). [Step 1](/field-notes/should-we-use-ai.html) made the people commitment. This is step 2: break down the work.
 
 ## Start at the foundation: what is a job?
 

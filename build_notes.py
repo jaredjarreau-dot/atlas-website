@@ -132,7 +132,7 @@ ARTICLE_TEMPLATE = """\
             <a href="/field-notes.html">Field Notes</a>
         </div>
         <h1 class="fn-article-title">{title}</h1>
-        <p class="fn-article-meta">{date}{series_meta}</p>
+        <p class="fn-article-meta">{date} &middot; By <a href="/#about">Jared Jarreau</a>{series_meta}</p>
     </div>
 </header>
 

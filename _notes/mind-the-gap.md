@@ -64,7 +64,7 @@ For example, for the recruiting coordinator:
 | **Sourcing analytics** | A step up from today | A short course |
 | **Manual sourcing, for when the bot fails** | Used less, still needed | Keep it warm |
 
-Three things to keep in mind:
+Before you build the plan, keep these in mind:
 
 - **The prompt compares two jobs, not people.** Your employees are usually more skilled than their job description, especially in skills today's job doesn't use. Go to the people next, through self and manager reviews or a skills inventory. Never paste employee data into a public AI tool.
 - **Build from the skills next door.** In a Harvard Business School experiment, people from neighboring roles who used AI nearly matched the experts; people from far-off fields didn't. So look next door first: with AI's help, someone from a neighboring role can often grow into the redesigned job faster than an outside hire.
