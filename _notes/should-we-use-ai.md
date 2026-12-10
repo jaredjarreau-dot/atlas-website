@@ -57,11 +57,11 @@ Gallup's engagement findings are concerning. Since 2020, the share of engaged U.
 
 The headlines aren't helping. Amazon's CEO told employees AI "will reduce our total corporate workforce." Shopify asks teams to show why AI can't do the work before they ask for more headcount. Salesforce's support team shrank from about 9,000 people to 5,000 as AI agents took over half the conversations.
 
-Each of those stories is really about one question: how many people can AI replace? That's the wrong question. It starts with the cut instead of the work. Cuts may end up being part of the answer, but they belong at the end of the process, not the beginning.
+Each of those stories is really about one question: how many people can AI replace? That's the wrong question. It's a top-down dictate rather than a bottom-up analysis. Cuts may end up being part of the answer, but they belong at the end of the process, not the beginning.
 
-## The social contract is changing
+## Three directions, three bets
 
-Forty-year careers with one employer were common not that long ago. Few people expect that now, and AI is landing on top of that change. Organizations are making one of three bets on how it plays out.
+Organizations seem to be moving in one of three directions, and each is a bet on how AI will play out.
 
 **Bet one: AI will do the work, so people won't matter much.** Klarna's CEO put it plainly in December 2024: "AI can already do all of the jobs that we, as humans, do." Picture this bet as an upside-down pyramid. It leads with the finances: cut people to fund AI, then mandate adoption. It runs on fear, intended or not, and the whole thing balances on a tiny point: AI first, people last. Within months, Klarna was bringing people back. The idea hasn't gone away; they just weren't ready. They started with the cost, and the work said no.
 
@@ -75,11 +75,9 @@ That discontent is an opening. For some organizations, "a person answers the pho
 
 Employees notice which bet you're making. In an Edelman poll, 59% of U.S. employees said they'd be more enthusiastic about AI if they believed their employer was using it to make them more productive, not to cut jobs.
 
-Investing in AI isn't wrong. Making it the foundation, the first thing you look at, is.
-
 ## Ford and the $5 day
 
-So how do you build the pyramid right side up? The last big workforce revolution offers a lesson.
+Bets one and two both depend on AI adoption. So what can we learn from the last big workforce revolution?
 
 In 1913, Henry Ford rolled out the moving assembly line at Highland Park, built on the new technology of his day: electricity. It cut the time to assemble a Model T chassis from more than 12 hours to about 90 minutes. The owners got a faster line, and management got the output. The workers got a faster, more monotonous job for the same pay, and they voted with their feet. Turnover hit 370% that year: Ford hired more than 50,000 people to keep about 13,600 on the payroll. On a typical day, about 10% of the workforce didn't show up.
 
@@ -99,11 +97,7 @@ From my background in rewards, there's one radio station everyone is tuned to: W
 | **Managers** | Less routine reporting and more time coaching; measured by what the team delivers, not by headcount; new skills, like leading people and AI agents together |
 | **Employees** | New skills, including AI fluency, that grow a career here or anywhere; less repetitive work and more of the work that needs a person; and ??? |
 
-The employee column was the hardest to fill in, and that's the point. If you can't answer WII-FM for employees, why would they adopt?
-
-The manager column has a twist of its own. Management roles are often sized by headcount today. If a VP goes from $10 million in revenue with 50 people to $20 million with five, is that a demotion? How we size and pay management roles will have to change.
-
-Profit sharing was Ford's answer. Yours might be different. A menu, not a ranking:
+Profit sharing was Ford's answer. Yours might be different. A sample menu to consider:
 
 - **Share the gains:** profit sharing, gainsharing, employee ownership.
 - **Security:** a commitment to redeploy before you cut.
@@ -116,7 +110,7 @@ Profit sharing was Ford's answer. Yours might be different. A menu, not a rankin
 
 ## Make it make $ense
 
-How does your employee value proposition hold up for each of your three stakeholder groups? Does it reward AI adoption, or at least make room for it? This isn't about giving money away. It's a business case: Ford shared the gains because it made Ford more money.
+How does your employee value proposition hold up for each of your three stakeholder groups? Does it reward AI adoption, or at least make room for it? This isn't about giving money away. It's a business case: Ford shared the gains to incentivize adoption, and because it made the company more money.
 
 The question every organization should be able to answer before it redesigns a single job: how will our value proposition change to earn adoption?
 
