@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Six levels of human-AI balance and a five-question decision tree for deciding how much AI each task in a job should get. Part 2 of 3.">
-    <title>Find the Human-AI Balance Point, Task by Task | Atlas Strategies</title>
+    <meta name="description" content="Where you earn an AI job redesign: what makes a job worth doing, six levels of human-AI balance, a decision tree for each task, cost and risk checks, and the freed-up time. Step 3 of 5.">
+    <title>AI Job Redesign, Step 3: Find the Human-AI Balance Point | Atlas Strategies</title>
     <link rel="stylesheet" href="../style.css">
     <link rel="canonical" href="https://atlas-strategies.co/field-notes/find-the-balance-point.html">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="Find the Human-AI Balance Point, Task by Task">
-    <meta property="og:description" content="Six levels of human-AI balance and a five-question decision tree for deciding how much AI each task in a job should get. Part 2 of 3.">
+    <meta property="og:title" content="AI Job Redesign, Step 3: Find the Human-AI Balance Point">
+    <meta property="og:description" content="Where you earn an AI job redesign: what makes a job worth doing, six levels of human-AI balance, a decision tree for each task, cost and risk checks, and the freed-up time. Step 3 of 5.">
     <meta property="og:url" content="https://atlas-strategies.co/field-notes/find-the-balance-point.html">
     <meta property="og:image" content="https://atlas-strategies.co/images/share-card.png">
     <meta property="og:site_name" content="Atlas Strategies">
     <meta name="twitter:card" content="summary">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Find the Human-AI Balance Point, Task by Task", "description": "Six levels of human-AI balance and a five-question decision tree for deciding how much AI each task in a job should get. Part 2 of 3.", "url": "https://atlas-strategies.co/field-notes/find-the-balance-point.html", "image": "https://atlas-strategies.co/images/share-card.png", "author": {"@type": "Person", "name": "Jared Jarreau", "url": "https://atlas-strategies.co"}, "publisher": {"@type": "Organization", "name": "Atlas Strategies", "url": "https://atlas-strategies.co", "logo": "https://atlas-strategies.co/images/share-card.png"}, "datePublished": "2026-12-11"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "AI Job Redesign, Step 3: Find the Human-AI Balance Point", "description": "Where you earn an AI job redesign: what makes a job worth doing, six levels of human-AI balance, a decision tree for each task, cost and risk checks, and the freed-up time. Step 3 of 5.", "url": "https://atlas-strategies.co/field-notes/find-the-balance-point.html", "image": "https://atlas-strategies.co/images/share-card.png", "author": {"@type": "Person", "name": "Jared Jarreau", "url": "https://atlas-strategies.co"}, "publisher": {"@type": "Organization", "name": "Atlas Strategies", "url": "https://atlas-strategies.co", "logo": "https://atlas-strategies.co/images/share-card.png"}, "datePublished": "2026-12-11"}</script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-JEK20X5L8E"></script>
     <script>
@@ -35,7 +35,7 @@
             <span>/</span>
             <a href="/field-notes.html">Field Notes</a>
         </div>
-        <h1 class="fn-article-title">Find the Balance Point: How Much AI Each Task Should Get</h1>
+        <h1 class="fn-article-title">Step 3: (Re)design the Work</h1>
         <p class="fn-article-meta">December 11, 2026</p>
     </div>
 </header>
@@ -47,22 +47,95 @@
 img { max-width: 100%; height: auto; border-radius: 6px; margin: 14px 0 6px; }
 .caption { font-size: 14px; color: #6B6B6B; margin: 0 0 26px; }
 .series { border-left: 4px solid var(--gold); background: #F7F5F2; padding: 14px 18px; margin: 22px 0 30px; font-size: 15px; line-height: 1.6; }
+.questions { background: #F7F5F2; border-left: 4px solid var(--navy); border-radius: 0 6px 6px 0; padding: 16px 22px; margin: 18px 0 24px; }
+.questions ul { list-style: none; margin: 0; padding: 0; counter-reset: q; }
+.questions li { counter-increment: q; position: relative; padding: 7px 0 7px 38px; margin: 0; font-size: 17px; font-weight: 600; color: var(--navy); border-bottom: 1px solid #E6E1D8; }
+.questions li:last-child { border-bottom: none; }
+.questions li::before { content: counter(q); position: absolute; left: 0; top: 7px; width: 24px; height: 24px; border-radius: 50%; background: var(--navy); color: #fff; font-size: 13px; line-height: 24px; text-align: center; }
+.questions li p { margin: 0; }
 table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 15px; line-height: 1.5; }
 th, td { padding: 10px 12px; border-bottom: 1px solid var(--card-border); text-align: left; vertical-align: top; }
 th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 @media (max-width: 600px) { table { font-size: 14px; } th, td { padding: 8px 6px; } }
+.sources, .sources p { font-size: 13px !important; line-height: 1.55 !important; color: #6B6B6B; }
+.sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
-<div class="series"><strong>Find the Balance Point, a three-part series.</strong><br>
-Part 1: <a href="/field-notes/should-we-use-ai.html">"Should we use AI?" is an incomplete question</a><br>
-Part 2: Find the balance point, one task at a time (you're here)<br>
-Part 3: <a href="/field-notes/before-you-finalize-the-plan.html">Before you finalize the plan</a></div>
+<div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
+Step 1: <a href="/field-notes/should-we-use-ai.html">Start with a people commitment</a><br>
+Step 2: <a href="/field-notes/break-down-the-work.html">Break down the work</a><br>
+Step 3: (Re)design the work (you're here)<br>
+Step 4: <a href="/field-notes/identify-the-skills.html">Identify the skills that stay human</a><br>
+Step 5: <a href="/field-notes/mind-the-gap.html">Mind the gap</a></div>
 
-<p><a href="/field-notes/should-we-use-ai.html">Part 1</a> broke a job into tasks and cut the ones that don't add value. This part decides how much AI each remaining task should get. The answer is a point on a scale, not a yes or no, and it can be different for every task in the same job.</p>
-<h2>The six levels</h2>
+<p>In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI" (December 11, 2026), we set out to answer four questions:</p>
+<div class="questions">
+<ul>
+<li>What should people do?</li>
+<li>What should AI do?</li>
+<li>What does that mean for our workforce plan?</li>
+<li>And how do we earn AI adoption?</li>
+</ul>
+</div>
+<p>We answered them in five steps, one role at a time.</p>
+<p><a href="/field-notes/break-down-the-work.html">Step 2</a> broke one workflow into outputs, inputs and today's tasks. This is step 3: (re)design the work. It's the longest step, and it's where you earn the redesign. Five stops:</p>
+<ol>
+<li><strong>Back to basics:</strong> what makes a job worth doing.</li>
+<li><strong>The human-AI balance:</strong> six levels, from AI on its own to no AI at all.</li>
+<li><strong>Find the balance point:</strong> let AI propose a route, then run each task through a decision tree.</li>
+<li><strong>The boss fight:</strong> the all-in cost, what happens when it goes wrong, and how fast people can absorb the change.</li>
+<li><strong>A day in the life, redesigned:</strong> where the freed-up time goes.</li>
+</ol>
+<h2>1. Back to basics: what makes a job worth doing?</h2>
+<p>Before you rebuild anything, get back to basics. About 50 years of work design research boils down to six things that make a job compelling: the kind someone wants to do, and stays engaged in. That isn't just good for the person. Engaged people who stay, keep learning and own their results are what create the most value for the organization over the long run. So treat these six as design criteria for everything that follows.</p>
+<table>
+<thead>
+<tr>
+<th>What makes it worth doing</th>
+<th>AI used irresponsibly</th>
+<th>AI used responsibly</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Variety:</strong> different kinds of work, not the same thing all day</td>
+<td>People only review bot output all day</td>
+<td>The bot takes the mundane; people get the interesting cases</td>
+</tr>
+<tr>
+<td><strong>Ownership:</strong> owning a result that matters to someone</td>
+<td>The bot owns the process; the work disappears behind it</td>
+<td>The person owns the outcome and takes the cases that need them</td>
+</tr>
+<tr>
+<td><strong>Agency:</strong> having a say in how the work gets done</td>
+<td>The algorithm sets the pace and the script</td>
+<td>The person sets the rules the AI follows</td>
+</tr>
+<tr>
+<td><strong>Mastery:</strong> growing your skills</td>
+<td>Skills fade, and nobody can do the work when the bot breaks</td>
+<td>AI as a coach; skills stay sharp</td>
+</tr>
+<tr>
+<td><strong>Connection:</strong> working with other people</td>
+<td>Talking to bots instead of with colleagues</td>
+<td>More time with customers and teammates</td>
+</tr>
+<tr>
+<td><strong>Workload:</strong> challenge without burnout</td>
+<td>Expecting the judgment-heavy work to scale like the easy work did</td>
+<td>A healthy cap on the hard cases, with room for a life outside work</td>
+</tr>
+</tbody>
+</table>
+<p>That last row is the one people miss. If AI clears half the queue, people can't simply take on twice the hard cases. Thinking work doesn't scale in a straight line, and that's where burnout comes from.</p>
+<p>AI can raise performance and still create a worse job. In a 2025 study, people who had AI help did better on the task, but when they went back to working alone, their motivation dropped and boredom rose. If the person only reviews bot output all day, you've built the most boring job in the building. Only design can make the work worth doing.</p>
+<h2>2. AI isn't just a bot. It's a balance.</h2>
 <p><img alt="Six levels from Observer, where AI runs on its own, to Practitioner, where the person does the work" src="/images/balance-point/balance-point-levels.jpg" /></p>
-<p class="caption">As you move right, AI autonomy shrinks and human involvement grows. Every level has a risk to watch.</p>
+<p class="caption">As you move right, AI's share shrinks and the person's share grows.</p>
 
+<p>The scale adapts University of Washington research on how much autonomy to give an AI agent, defined by the role the person plays. I added a sixth level: no AI at all.</p>
 <table>
 <thead>
 <tr>
@@ -94,20 +167,24 @@ Part 3: <a href="/field-notes/before-you-finalize-the-plan.html">Before you fina
 </tr>
 <tr>
 <td><strong>Operator</strong></td>
-<td>The person directs every step and makes every call. AI helps only when asked.</td>
-<td>Keeping your skills sharp</td>
+<td>The person directs every step and makes every call. AI acts when asked: research, prep, a first look.</td>
+<td>Doing it by hand out of habit</td>
 </tr>
 <tr>
 <td><strong>Practitioner</strong></td>
-<td>No AI. Presence, trust or judgment is the job.</td>
-<td>Make it a choice, not a default</td>
+<td>The person does the work start to finish. Presence, trust and judgment are the job.</td>
+<td>Holding on to tasks AI could safely do</td>
 </tr>
 </tbody>
 </table>
-<h2>Walk the tree: the first yes is the stop</h2>
-<p><img alt="Decision tree: start by asking if the task adds value, then five yes-or-no questions that stop at a level" src="/images/balance-point/balance-point-tree.jpg" /></p>
-<p class="caption">Start with AI running the task alone, then add the person back one level at a time. Stop at the first yes.</p>
-
+<p>Stanford researchers asked 1,500 workers in 104 occupations how much AI they actually want. In almost half the occupations, the top answer was an equal partnership: the middle of this scale, not the edges.</p>
+<p>Whatever level you pick, the accountability doesn't move. Someone still owns the work.</p>
+<h2>3. Find the balance point</h2>
+<p><strong>Let AI propose the route.</strong> In 2016, Google DeepMind's AlphaGo played world champion Lee Sedol at Go. In game two, AlphaGo played Move 37, a move it estimated a human expert would make about once in 10,000 tries. It went against centuries of conventional teaching, and it won the game. Two games later, Lee Sedol answered with Move 78, a move AlphaGo gave the same odds, and won that game. Since AI arrived, human Go players have made better and more original moves, taking the game to a higher level.</p>
+<p>Your workflow isn't Go. Go has a clear goal, fixed rules and millions of practice games, which is why a person still judges the route. But the lesson carries over: give your AI tool only the inputs and the output, tell it to ignore how you do the work today, and ask it to design the route. It may come back with something against conventional wisdom. That's the point. The redesign is still yours to own, not the AI's. You're the domain expert, and this gives you a new way to look at the process: take what it suggests and push it further. The free <a href="/field-notes/workflow-redesign-prompt.html">Workflow Redesign Prompt</a> does exactly this.</p>
+<p><strong>Then run each task through the decision tree.</strong> With a proposed workflow next to today's, take each task in the new one through these questions.</p>
+<p><strong>Start: does this task add value to the output?</strong> If not, cut it, unless there's a compliance or regulatory reason it has to stay. Michael Hammer said it in 1990: "Don't automate, obliterate."</p>
+<p>Then walk the questions in order, starting with AI running the task alone and adding the person back one level at a time. The first yes is the stop. If nothing passes, the task stays with the person.</p>
 <table>
 <thead>
 <tr>
@@ -118,13 +195,8 @@ Part 3: <a href="/field-notes/before-you-finalize-the-plan.html">Before you fina
 </thead>
 <tbody>
 <tr>
-<td>Start</td>
-<td>Does this task add value to the output?</td>
-<td>If no: <strong>cut it</strong> or combine it</td>
-</tr>
-<tr>
 <td>1</td>
-<td>Would a mistake stay contained and get caught, with no one stepping in?</td>
+<td>If AI did this alone, would a mistake stay contained and get caught, with no one stepping in?</td>
 <td><strong>Observer</strong>: AI runs it; a person monitors</td>
 </tr>
 <tr>
@@ -145,54 +217,83 @@ Part 3: <a href="/field-notes/before-you-finalize-the-plan.html">Before you fina
 <tr>
 <td>5</td>
 <td>Can AI help, even if only when asked?</td>
-<td><strong>Operator</strong>: you direct; AI acts when asked</td>
+<td><strong>Operator</strong>: AI acts when asked</td>
 </tr>
 <tr>
 <td></td>
 <td>No to all</td>
-<td><strong>Practitioner</strong>: the person does it; being there is the point</td>
+<td><strong>Practitioner</strong>: the person does it</td>
 </tr>
 </tbody>
 </table>
-<p>The order matters. Starting from full autonomy and adding the person back forces you to name <em>why</em> a person is needed. Starting from "a person does it" and adding AI tends to stop at whatever feels comfortable.</p>
-<h2>An example: four tasks from one job</h2>
-<p>Here's the tree applied to a recruiting coordinator. These are illustrations, not recommendations; your answers depend on your tools, your volume and your risk.</p>
+<p>Question 1 is where Air Canada got caught. In 2024, its website chatbot promised a customer a bereavement refund the policy didn't allow. Air Canada argued it wasn't responsible for what its chatbot said. The tribunal disagreed. That task wasn't ready for Observer; it needed to sit further along the scale.</p>
+<p>Why does this framework start with Observer, where AI runs the task and a person monitors? To see the full range of options, and to show where people add the most. Starting from today's workflow, it's natural to make small changes and stop. Starting from the other end, each step back toward the person names what people bring: judgment, know-how, relationships.</p>
+<p>Where you start the analysis isn't where you start the change. The tree shows the destination, not the pace. Moving a task from Practitioner to Observer overnight is a lot of change at once, and too much change too quickly is how adoption fails. Slow and steady is a proven way to win the race.</p>
+<p><strong>One workflow, five balance points.</strong> For the recruiting coordinator's sourcing work (illustrations, not recommendations; your answers depend on your tools, volume and risk):</p>
 <table>
 <thead>
 <tr>
 <th>Task</th>
-<th>How the questions go</th>
-<th>Stop</th>
+<th>Balance point</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Find interview times</strong></td>
-<td>1: Yes. A bad slot shows up as a calendar conflict and gets fixed.</td>
-<td>Observer</td>
+<td><strong>Scheduling interviews</strong></td>
+<td>Approver: AI books them; a person handles the exceptions</td>
 </tr>
 <tr>
-<td><strong>Hand off an accepted offer</strong></td>
-<td>1: No, a missing document can stall a start date. 2: Yes, you can list the exceptions (missing forms, a changed start date).</td>
-<td>Approver</td>
+<td><strong>Searching the applicant tracking system</strong></td>
+<td>Consultant: AI leads the search and checks in on what "qualified" means</td>
 </tr>
 <tr>
-<td><strong>Screen candidates</strong></td>
-<td>1: No, a qualified person screened out never resurfaces. 2: No, you can't list every edge case. 3: No, judgment is needed on every candidate. 4: Yes.</td>
-<td>Collaborator</td>
+<td><strong>The posting and candidate outreach</strong></td>
+<td>Collaborator: AI drafts; the person shapes it and signs off</td>
 </tr>
 <tr>
-<td><strong>Approve the offer</strong></td>
-<td>1 to 4: No, this is a person's call. 5: Yes, AI can pull market data when asked.</td>
-<td>Operator</td>
+<td><strong>The first call with a candidate</strong></td>
+<td>Operator: the person runs it; AI preps when asked</td>
+</tr>
+<tr>
+<td><strong>Career days</strong></td>
+<td>Practitioner: being there is the point</td>
 </tr>
 </tbody>
 </table>
-<p>One job, four different balance points. That's the point of asking task by task.</p>
-<h2>Where this comes from</h2>
-<p>The six levels adapt Kevin Feng, David McDonald and Amy Zhang's <a href="https://arxiv.org/abs/2506.12469">"Levels of Autonomy for AI Agents"</a> (University of Washington and the Knight First Amendment Institute, 2025). Their method of starting with no human help and adding it back until the results meet the bar is the basis for this tree. The No AI level, the questions and the three checks in Part 3 are mine.</p>
-<h2>What's next</h2>
-<p>A balance point is a draft until it survives three checks: cost, scale and risk. That's <a href="/field-notes/before-you-finalize-the-plan.html">Part 3: Before you finalize the plan</a>.</p>
+<p>And if the team isn't ready for any of it? Then every task stops at Operator for now, and the fix is back in <a href="/field-notes/should-we-use-ai.html">step 1</a>, the people commitment, not automating around them.</p>
+<h2>4. The boss fight</h2>
+<p>Every good game ends with a boss fight, and this one has three bosses. A balance point is a draft until it beats all three.</p>
+<p><strong>Boss one, economics: what's the all-in cost, at our volume?</strong> This is the big one everyone sees coming. We know what people cost and how long the work takes, so we can do that math. We know what AI costs too, but today's prices are probably subsidized, so do the math at unsubsidized prices. Add data cleanup (people are good with messy, unstructured data; AI is getting better, but it's still not great at it), the time to review the output, and getting people ready. And volume matters: something that happens five times a year rarely pays for an agent; something that happens 500 times a week might.</p>
+<p><strong>Boss two, risk and governance: what happens if, or when, it goes wrong?</strong> This is the little one everyone underestimates, until he wrecks the castle. Are we compliant? Do we still have the skills in house to fix it? Can we get back up in a day, or an hour? How big is the hit, in reputation and in cash?</p>
+<p><strong>Boss three, change: can people absorb this much change, this fast?</strong> Think of the Thwomp, the stone block that crashes down if you rush underneath it but lets you pass if you time your move. A redesign can win on cost and risk and still lose here. Count how many workflows are changing for the same team at once. Check that managers have the time and tools to lead it. And phase the big jumps, one level at a time. If a task loses this fight, don't change its balance point; change the pace.</p>
+<p>If a task loses on cost or risk, revisit its balance point. Before anything goes live, test it: run the new workflow alongside the old one, check the outputs, then let it run.</p>
+<p>The free <a href="/field-notes/before-you-finalize-the-plan.html">Cost Ledger and Risk Check</a> has a simplified three-year cost ledger with a worked example, the full risk checklist and a change readiness checklist, to take to your finance, risk and HR partners.</p>
+<h2>5. A day in the life, redesigned</h2>
+<p>You've balanced the tasks and beaten the bosses. This last stop decides whether you gain anything at all.</p>
+<p>In Asana's survey of knowledge workers, 58% of the day goes to work about work: email, meetings, approvals, status updates. A third goes to the skilled work people were hired for, and under 10% to strategy.</p>
+<p>Remember Ford and electricity from <a href="/field-notes/should-we-use-ai.html">step 1</a>? Here's how he built that workflow. When factories got electricity, most just swapped the big steam engine for a big electric motor and kept the same floor plan. Productivity barely moved for decades. Ford redesigned the workflow instead: motors on groups of machines, then on each machine, so every tool could sit where the work needed it, in the order the work happens. That redesign helped make the moving assembly line possible.</p>
+<p>AI is the same. Swap it in and the day doesn't change. Redesign the work and it does. Two places to start:</p>
+<ol>
+<li><strong>Find the wasted time.</strong> AI can draft the offer letter in five minutes, but if it still needs three signatures and waits for Tuesday's comp meeting, you saved five minutes, not two weeks. Approve by exception: inside the pre-approved range, it goes straight through. Same for meetings: if a meeting exists to share status, maybe a summary replaces it. Keep meetings for decisions and relationships.</li>
+<li><strong>Limit AI slop.</strong> AI makes output cheap, so we get more of it. Ask a question, get back 100 pages. Nobody reads it, so it gets summarized, and soon we're reading summaries of summaries. In a 2025 survey, 40% of U.S. desk workers had received this kind of "workslop" in the past month, and each piece took about two hours to deal with. Set rules up front for what AI output should look like, ask for less, and remember that the sender owns what they send.</li>
+</ol>
+<p>A tangent worth taking: the anthropologist David Graeber's 2018 book <em>Bullshit Jobs</em> argued that a lot of work exists mainly to look like work: the box-tickers, the status reports nobody reads, the meetings about meetings. He opened with a 2015 YouGov poll in which 37% of British workers said their job didn't make a meaningful contribution to the world. Later studies found that share much lower, but anyone who has sat through a status meeting knows the feeling. AI makes that kind of work cheaper to produce, so it can grow instead of shrink. The redesign is your chance to ask, for every recurring report and meeting, whether it adds value to the output, just as the tree asks of every task.</p>
+<p>Then decide what fills the freed-up time: the backlog, the hard cases and exceptions, reviewing and owning the AI's output, customers and colleagues, learning and coaching, or time given back to the people doing the work, like a shorter week, as a real way to share the gains. Check the result against the six basics from stop 1.</p>
+<p><strong>Be intentional about what goes back into the job, or the inbox will decide for you.</strong></p>
+<h2>Recap: how you earned the redesign</h2>
+<ol>
+<li>You set design criteria: the six things that make a job worth doing.</li>
+<li>You placed each task on the human-AI balance, not a yes-or-no.</li>
+<li>You let AI propose a novel route, then ran every task through the tree, cutting what doesn't add value.</li>
+<li>You checked the plan against the all-in cost, the risk and the pace of change, and tested it before go-live.</li>
+<li>You found the wasted time and decided where the freed-up time goes, instead of letting the inbox decide.</li>
+</ol>
+<h2>Next</h2>
+<p>The job is rebuilt. <a href="/field-notes/identify-the-skills.html">Step 4</a> connects it to people: the skills the redesigned job needs.</p>
+<p><em>Free to use, share and adapt under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 license (CC BY 4.0)</a>. Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.</em></p>
+<div class="sources">
+<p><strong>Sources:</strong> David Graeber, <em>Bullshit Jobs: A Theory</em> (Simon &amp; Schuster, 2018). Hackman &amp; Oldham (1976, 1980), the Job Characteristics Model; Humphrey, Nahrgang &amp; Morgeson (2007), a meta-analysis of 259 studies, <em>Journal of Applied Psychology</em>; Parker's SMART work design. Wu et al. (2025), "Human-generative AI collaboration enhances task performance but undermines intrinsic motivation," <em>Scientific Reports</em>. The six levels adapt Kevin Feng, David McDonald and Amy Zhang's <a href="https://arxiv.org/abs/2506.12469">"Levels of Autonomy for AI Agents"</a> (2025); their method of starting with no human help and adding it back until results meet the bar is the basis for the tree. The No AI level, the descriptions and the questions are mine. Shao et al. (2025), "Future of Work with AI Agents," Stanford. Shin, Kim, van Opheusden &amp; Griffiths (2023), <em>PNAS</em>. Michael Hammer (1990), "Reengineering Work: Don't Automate, Obliterate," <em>Harvard Business Review</em>. <em>Moffatt v. Air Canada</em>, 2024 BCCRT 149. Asana, Anatomy of Work Index (2022). Paul David (1990), "The Dynamo and the Computer," <em>American Economic Review</em>. Stanford Social Media Lab and BetterUp Labs, "AI-Generated 'Workslop' Is Destroying Productivity," <em>Harvard Business Review</em> (Sept. 2025).</p>
+</div>
 
         <div class="fn-cta-box">
             <h3>Discuss your compensation architecture</h3>
