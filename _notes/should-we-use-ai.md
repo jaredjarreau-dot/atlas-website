@@ -108,7 +108,7 @@ Profit sharing was Ford's answer. Yours might be different. A sample menu to con
 - **Voice:** involve the people who do the work in the redesign.
 - **Recognition,** and how managers are sized and paid.
 
-Align the incentives, and you earn the adoption.
+Aligning the incentives is how you can earn the adoption.
 
 ## Make it make $ense
 
