@@ -83,7 +83,7 @@ In 1913, Henry Ford rolled out the moving assembly line at Highland Park, built 
 
 The technology worked. The adoption didn't.
 
-Ford's fix was pay. In January 1914, he announced the $5 day: from about $2.34 for a nine-hour day to $5 for eight hours, roughly double, paid largely as a profit-sharing bonus and with strings attached. Now the line came with a reason to stay. Thousands of job seekers lined up outside the plant. Turnover fell to 54% in 1914, quits dropped 87%, daily absenteeism fell to about 2.5%, and productivity rose an estimated 40% to 70% alongside it. His thanks? His own shareholders, the Dodge brothers, sued him.
+Ford's fix was pay. In January 1914, he announced the $5 day: from about $2.34 for a nine-hour day to $5 for eight hours, roughly double, paid largely as a profit-sharing bonus and with strings attached. Now the line came with a reason to stay. Thousands of job seekers lined up outside the plant. Turnover fell to 54% in 1914, quits dropped 87%, daily absenteeism fell to about 2.5%, and productivity rose an estimated 40% to 70% alongside it.
 
 Ford had a technology plan. Until the $5 day, he didn't have an adoption plan.
 
