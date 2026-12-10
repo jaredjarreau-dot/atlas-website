@@ -64,10 +64,12 @@ For example, for the recruiting coordinator:
 Three things to keep in mind:
 
 - **The prompt compares two jobs, not people.** Your employees are usually more skilled than their job description, especially in skills today's job doesn't use. Go to the people next, through self and manager reviews or a skills inventory. Never paste employee data into a public AI tool.
-- **Build from the skills next door.** In a Harvard Business School experiment, people from neighboring roles who used AI nearly matched the experts; people from far-off fields didn't. AI can provide the map, but someone still has to walk the terrain.
+- **Build from the skills next door.** In a Harvard Business School experiment, people from neighboring roles who used AI nearly matched the experts; people from far-off fields didn't. So look next door first: with AI's help, someone from a neighboring role can often grow into the redesigned job faster than an outside hire.
 - **Run a reality check on the balance.** Does the redesign plan from step 3 still hold up now that you can see the skills gap? If the gap is large and the timeline is short, a task may need to sit closer to the person for now.
 
-**Who closes the gap?** You could do it all yourself. I'm sure you've got the time. Closing the gap, and the redesign behind it, takes the whole team. Use this like a RACI, or whatever accountability guide you prefer.
+### (Re)design takes a village
+
+You can't do it alone. Closing the gap, and the redesign behind it, takes the whole team. Build a RACI that works for your organization, or use whatever accountability guide you prefer. Here are a few ideas for the roles and what each one owns:
 
 | Who | Role | What they do |
 |---|---|---|
@@ -77,9 +79,7 @@ Three things to keep in mind:
 | **HR** | Facilitate | Train managers on the method and tools; document the outcomes: job descriptions, grades, pay, FLSA status |
 | **Partners** | Advise | Finance, IT, Risk, Legal and others |
 
-**HR doesn't (re)design the jobs. HR makes sure the (re)design is well managed and gives managers the tools.** Your employees know the processes best, and they already have ideas. Leaving them out is a tell that someone is managing by fear.
-
-That's how you earn the adoption.
+Your employees know the processes best, and they already have ideas. Giving them a real role in the redesign is how you earn AI adoption.
 
 This is a cycle, not a project. AI keeps changing, so you'll rerun it.
 
@@ -90,22 +90,26 @@ As big or as small, as rigorous or as quick, as you make it. Ask: will this work
 Start small. Pick one workflow or one job, break it down, build it back up, identify the skills and put together a plan. Once you've done one, you have momentum. Then the next one, and the next.
 
 
-## The four questions, answered
+## The four questions: my answers, and yours
+
+Here's how I'd answer the four questions we started with. Yours will depend on your organization, and they should.
 
 1. **What should people do?** Own the outcomes. Be there, build trust and make the judgment calls.
 2. **What should AI do?** The work that passes the decision tree and survives the boss fight. Designed responsibly, AI can have a role in the workflow.
 3. **What does it mean for our workforce plan?** You know the skills gap and can build a plan to close it, including where the freed-up time goes and the skills it needs.
-4. **How do we earn the adoption?** Answer WII-FM. Make a people commitment part of your employee value proposition, let managers lead and let employees shape the redesign.
+4. **How do we earn AI adoption?** Answer WII-FM. Make a people commitment part of your employee value proposition, let managers lead and let employees shape the redesign.
 
 Gallup backs this up: engagement runs 15 points higher where employees say there's a clear AI plan, and 18 points higher with active manager support.
+
+So, how would you answer them for your organization? Try it with one workflow, and I'd love to hear what you find.
 
 ## The payoff
 
 AI has the greatest payoff when you redesign the work. When McKinsey looked at 25 practices companies use with AI, redesigning workflows had the biggest effect on whether AI showed up in the bottom line, and only about one in five companies had done it.
 
-It isn't a get-rich-quick scheme. It takes effort and time, and it's a moving target, which makes it hard. But things that are hard to do are usually worth doing.
+It isn't a get-rich-quick scheme. It takes effort and time, and it's a moving target, which makes it hard. But it's totally worth doing.
 
-And if your organization wants to stay fully human, these principles still work: set every task to Practitioner. Designing a compelling job, counting the cost, managing the risk and getting the process basics right apply to every workflow. They applied in 1980, when Dolly sang about working 9 to 5, and they apply today.
+And if your organization wants to stay fully human, these principles still work: set every task to Practitioner. Designing a compelling job, weighing the investment against the return, managing the risk and getting the process basics right apply to every workflow. They applied in 1980, when Dolly sang about working 9 to 5, and they apply today.
 
 <div class="sources" markdown="1">
 
