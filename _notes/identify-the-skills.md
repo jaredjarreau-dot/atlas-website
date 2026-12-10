@@ -52,33 +52,31 @@ Here's where the redesign connects to people. Can the people you have today do t
 
 ## 1. Update the job description
 
-Rewrite the job description around its outputs and the tasks that stayed human.
+Rewrite the job description around its outputs, the tasks that stayed human and the AI tools the job now uses. Tasks that moved to AI don't leave the job: the person is still accountable for the result. So the description should name the tools and say what the person checks, approves and owns in the work the AI does.
 
 Rewriting it isn't enough on its own. When companies dropped degree requirements from job postings, fewer than 1 in 700 hires actually changed, because hiring habits didn't. The new description has to change how people hire, train and promote, not just what the posting says.
 
 ## 2. Agree on a skills language
 
-Pick a skills taxonomy so everyone across the organization talks about skills the same way. O*NET's is free and open. Lightcast, ESCO in Europe and SFIA for IT roles are other options, and your HR system may have one built in.
+The key is a common language. Pick a skills taxonomy so everyone across the organization, from managers to HR to the people doing the work, talks about skills the same way. O*NET's is free and open. Lightcast, ESCO in Europe and SFIA for IT roles are other options, and your HR system may have one built in.
 
 Whichever you pick, be consistent. The best taxonomy is the one your managers will actually use.
 
-## 3. Map each task to the skills it needs
-
-An expert, or an AI tool, maps each task that stayed human to the skills it requires.
-
-I built a free prompt for this: the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Give it the current job description and the redesigned one. It uses O*NET by default, and you can switch it to your own taxonomy. It returns the top skills for the role, the level the job needs today and after the redesign, and ideas for closing the gap.
-
-Take your company's name off the job descriptions, never use employee names, and never put pay data into a tool unless you know exactly where the data goes.
-
-## 4. Set the proficiency level
+## 3. Set the proficiency level
 
 The same skill shows up at very different levels. Take writing. O*NET's scale runs from writing down a guest's order (level 2) to an email to staff outlining new directives (level 4) to a novel for publication (level 6). Same skill, three very different jobs, and three very different paychecks.
 
-For each skill, set the level the redesigned job needs. O*NET rates every skill in every occupation by importance and level, which gives you a starting point. If you use the Skills Gap Prompt, check the levels it suggests against what the work really needs.
+For each skill, set the level the redesigned job needs. O*NET rates every skill in every occupation by importance and level, which gives you a starting point.
 
-One more check from my comp seat: when the job description changes, re-check the FLSA classification. If the judgment part of the job moved to AI, it may not be exempt anymore.
+## 4. Map each task to the skills it needs
+
+An expert, or an AI tool, maps each task that stayed human to the skills it requires.
+
+I built a free prompt for this: the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Give it the current job description and the redesigned one. It uses O*NET by default, and you can switch it to your own taxonomy. It returns the top skills for the role, the level the job needs today and after the redesign, and ideas for closing the gap. Check the levels it suggests against the ones you set in step 3.
 
 ## Next
+
+Take your company's name off the job descriptions, never use employee names, and never put pay data into a tool unless you know exactly where the data goes.
 
 You now know what the job needs: the demand side. [Step 5](/field-notes/mind-the-gap.html) compares it with what your people have today, and answers the four questions.
 
