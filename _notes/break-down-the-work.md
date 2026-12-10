@@ -56,9 +56,9 @@ We answered them in five steps, one role at a time.
 There are official definitions of a job, and plenty of opinions. Here's mine: **a job is accountability for outcomes, using workflows and tasks to get there.**
 
 ![A recruiting coordinator's job broken into its outcome, three workflows and nine tasks](/images/balance-point/balance-point-job.jpg)
-<p class="caption">A recruiting coordinator is accountable for qualified hires, on time, through a fair and compliant process. That outcome comes from three workflows, and each workflow is a handful of tasks.</p>
+<p class="caption">A recruiting coordinator is accountable for moving qualified candidates to an offer, on time, fairly and compliantly. That outcome comes from three workflows, and each workflow is a handful of tasks.</p>
 
-- **The job owns the outcome.** For the recruiting coordinator: qualified hires, on time, through a fair and compliant process.
+- **The job owns the outcome.** For the recruiting coordinator: moving qualified candidates to an offer, on time, fairly and compliantly. Not the hire itself: the hiring manager makes that call.
 - **Each workflow produces an output** from inputs and tasks. A job may have a couple of workflows or a lot, and they may or may not be well defined. One person may own part of a workflow, or all of it.
 - **The tasks are the steps in between,** and that's where AI fits, as leverage.
 
@@ -80,7 +80,7 @@ This step is about the current process, not the AI redesign. It's tempting to ju
 
 A Harvard working paper used data from Jellyfish, an engineering analytics platform, covering 655 companies that gave developers AI coding tools. Developers wrote about a third more code, but finished software didn't move, because the new code piled up waiting for review. They sped up one step without seeing the whole workflow, so the bottleneck just moved.
 
-If you've heard "we rolled out AI and nothing changed," that's usually why. And this is why we map the whole workflow first.
+If you've heard "we rolled out AI and nothing changed," that's usually why. It's also why we map the whole workflow first.
 
 ## Where to start
 

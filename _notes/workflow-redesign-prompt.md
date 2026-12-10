@@ -88,7 +88,7 @@ This prompt gives you a brainstorm, not a decision. You're still accountable for
 4. **Walk the levels yourself.** Use the AI's suggested level as a starting point, then run each task through the decision tree with the people who do the work.
 5. **Confirm tool fit with IT.** What Copilot (or any AI tool) can do depends on your license and admin settings, and AI chat tools don't always know what your version includes. Ask IT which version you have and what's turned on. The free Copilot Chat and a paid Microsoft 365 Copilot license are very different tools.
 6. **Check the data.** An AI-heavy workflow is only as good as its inputs. If the data isn't ready, that task steps back a level for now.
-7. **Run the three checks.** Before you finalize, test the plan for the all-in cost (at your volume), for risk and governance, and for how much change people can absorb at once. See [The Cost Ledger and Risk Check](/field-notes/before-you-finalize-the-plan.html).
+7. **Run the three checks.** Before you finalize, test the plan for the all-in cost (at your volume), for risk and governance, and for how much change the organization can absorb at once. See [The Cost Ledger and Risk Check](/field-notes/before-you-finalize-the-plan.html).
 8. **Test before it goes live.** Run the new workflow alongside the old one and check every output first.
 9. **Keep it confidential.** NEVER paste employee names, pay, client data or other personal information into a public AI tool.
 

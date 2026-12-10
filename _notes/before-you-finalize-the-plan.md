@@ -24,7 +24,7 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 
 <div class="series"><strong>Open-source tool: the AI Redesign Cost Ledger and Risk Check.</strong> <a href="/downloads/AI_Redesign_Cost_Ledger_and_Risk_Check.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year cost ledger at unsubsidized prices, with a worked example, a traffic-light risk check that tells you the most AI a task can have, and a change readiness check.</div>
 
-Before an AI redesign goes live, it has to answer three questions. What's the all-in cost, at our volume? What happens if, or when, it goes wrong? And can people absorb this much change, this fast? Your colleagues in accounting, risk management and HR answer questions like these every day, so partner closely with them.
+Before an AI redesign goes live, it has to answer three questions. What's the all-in cost, at our volume? What happens if, or when, it goes wrong? And can the organization absorb this much change, this fast? Your colleagues in accounting, risk management and HR answer questions like these every day, so partner closely with them.
 
 This page and the open-source workbook adapt two of their standard tools to a role (re)design. The cost ledger is the multi-year view finance uses to weigh any investment. The risk check works like the risk matrix a risk team uses to rank organizational risk, applied to a single task. The change readiness check is a short list to work through with HR or your change management lead. A task's balance point is a draft until it holds up under all three. If it doesn't, move it one level closer to the person and run the numbers again.
 
@@ -85,7 +85,7 @@ Are we compliant? Do we still have the skills in house to fix it? Can we get bac
 
 This is a checklist, not legal advice. For anything that touches hiring, pay or accommodation decisions, bring in your employment counsel before go-live.
 
-## Change readiness: can people absorb this much change, this fast?
+## Change readiness: can the organization absorb this much change, this fast?
 
 A plan can pass on cost and risk and still fail on adoption. Too much change, too quickly, is one of the most common reasons a redesign doesn't stick. It's the Change Readiness tab in the workbook: work through it with your HR or change management partner.
 

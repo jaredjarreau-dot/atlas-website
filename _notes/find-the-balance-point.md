@@ -54,12 +54,12 @@ We answered them in five steps, one role at a time.
 1. **Back to basics:** what makes a job worth doing.
 2. **The human-AI balance:** six levels, from AI on its own to no AI at all.
 3. **Find the balance point:** let AI propose a route, then run each task through a decision tree.
-4. **The boss fight:** the all-in cost, what happens when it goes wrong, and how fast people can absorb the change.
+4. **The boss fight:** the all-in cost, what happens when it goes wrong, and how fast the organization can absorb the change.
 5. **A day in the life, redesigned:** where the freed-up time goes.
 
 ## 1. Back to basics: what makes a job worth doing?
 
-Before you rebuild anything, get back to basics. About 50 years of work design research boils down to six things that make a job compelling: the kind someone wants to do, and stays engaged in. That isn't just good for the person. Engaged people who stay, keep learning and own their results are what create the most value for the organization over the long run. So treat these six as design criteria for everything that follows.
+Before you rebuild anything, get back to basics. About 50 years of work design research boils down to six things that make a job compelling: the kind someone wants to do, and stays engaged in. That isn't just good for the person. Engaged people who stay, keep learning and own their results are what create the most value for the organization over the long run. So treat these six as the design criteria for every job and workflow you redesign.
 
 | What makes it worth doing | AI used irresponsibly | AI used responsibly |
 |---|---|---|
@@ -76,19 +76,10 @@ AI can raise performance and still create a worse job. In a 2025 study, people w
 
 ## 2. AI isn't just a bot. It's a balance.
 
+This is the framework we'll use to answer the first two questions: what should people do, and what should AI do? The scale below adapts University of Washington research on how much autonomy to give an AI agent, defined by the role the person plays. I added a sixth level: no AI at all.
+
 ![Six levels from Observer, where AI runs on its own, to Practitioner, where the person does the work](/images/balance-point/balance-point-levels.jpg)
 <p class="caption">As you move right, AI's share shrinks and the person's share grows.</p>
-
-The scale adapts University of Washington research on how much autonomy to give an AI agent, defined by the role the person plays. I added a sixth level: no AI at all.
-
-| Level | The person's role | Watch for |
-|---|---|---|
-| **Observer** | AI runs on its own. The person monitors results, audits and owns the fallback. | Fading skills: keep a manual backup |
-| **Approver** | AI does the work and brings the person in only for risky or agreed-in-advance situations. | Exceptions nobody listed |
-| **Consultant** | AI takes the lead and checks in for expertise and preferences along the way. | Leading questions |
-| **Collaborator** | The person and AI plan and do the work together. AI drafts; the person shapes it and signs off. | Rubber-stamping |
-| **Operator** | The person directs every step and makes every call. AI acts when asked: research, prep, a first look. | Doing it by hand out of habit |
-| **Practitioner** | The person does the work start to finish. Presence, trust and judgment are the job. | Holding on to tasks AI could safely do |
 
 Stanford researchers asked 1,500 workers in 104 occupations how much AI they actually want. In almost half the occupations, the top answer was an equal partnership: the middle of this scale, not the edges.
 
@@ -96,7 +87,9 @@ Whatever level you pick, the accountability doesn't move. Someone still owns the
 
 ## 3. Find the balance point
 
-**Let AI propose the route.** In 2016, Google DeepMind's AlphaGo played world champion Lee Sedol at Go. In game two, AlphaGo played Move 37, a move it estimated a human expert would make about once in 10,000 tries. It went against centuries of conventional teaching, and it won the game. Two games later, Lee Sedol answered with Move 78, a move AlphaGo gave the same odds, and won that game. Since AI arrived, human Go players have made better and more original moves, taking the game to a higher level.
+Now put the scale to work, in two moves: let AI propose a new route for the workflow, then run each task through a decision tree. The first move starts with a board game.
+
+In 2016, Google DeepMind's AlphaGo played world champion Lee Sedol at Go. In game two, AlphaGo played Move 37, a move it estimated a human expert would make about once in 10,000 tries. It went against centuries of conventional teaching, and it won the game. Two games later, Lee Sedol answered with Move 78, a move AlphaGo gave the same odds, and won that game. Since AI arrived, human Go players have made better and more original moves, taking the game to a higher level.
 
 Your workflow isn't Go. Go has a clear goal, fixed rules and millions of practice games, which is why a person still judges the route. But the lesson carries over: give your AI tool only the inputs and the output, tell it to ignore how you do the work today, and ask it to design the route. It may come back with something against conventional wisdom. That's the point. The redesign is still yours to own, not the AI's. You're the domain expert, and this gives you a new way to look at the process: take what it suggests and push it further. The free [Workflow Redesign Prompt](/field-notes/workflow-redesign-prompt.html) does exactly this.
 
@@ -132,17 +125,15 @@ Where you start the analysis isn't where you start the change. The tree shows th
 | **The first call with a candidate** | Operator: the person runs it; AI preps when asked |
 | **Career days** | Practitioner: being there is the point |
 
-And if the team isn't ready for any of it? Then every task stops at Operator for now, and the fix is back in [step 1](/field-notes/should-we-use-ai.html), the people commitment, not automating around them.
-
 ## 4. The boss fight
 
-Every good game ends with a boss fight, and this one is a three-headed hydra. A balance point is a draft until it beats all three heads. Beat one or two and the plan still loses.
+Finding the balance point is only the first step. You can't redesign the workflow until the plan beats the boss, and every good game ends with a boss fight. This one is a three-headed hydra: beat one or two heads and the plan still loses.
 
 **Head one, economics: what's the all-in cost, at our volume?** This is the one everyone sees coming. We know what people cost and how long the work takes, so we can do that math. We know what AI costs too, but today's prices are probably subsidized, so do the math at unsubsidized prices. Add data cleanup (people are good with messy, unstructured data; AI is getting better, but it's still not great at it), the time to review the output, and getting people ready. And volume matters: something that happens five times a year rarely pays for an agent; something that happens 500 times a week might.
 
 **Head two, risk and governance: what happens if, or when, it goes wrong?** This is the one everyone underestimates, until it wrecks the castle. Are we compliant? Do we still have the skills in house to fix it? Can we get back up in a day, or an hour? How big is the hit, in reputation and in cash?
 
-**Head three, change management: can people absorb this much change, this fast?** A redesign can win on cost and risk and still lose here. Count how many workflows are changing for the same team at once. Get executive support, equip the managers who will lead it, then pilot and adjust before you scale: overlapping steps, not all at once. And phase the big jumps, one level at a time. If a task loses here, don't change its balance point; change the pace.
+**Head three, change management: can the organization absorb this much change, this fast?** A redesign can win on cost and risk and still lose here. Count how many workflows are changing for the same team at once. Get executive support, equip the managers who will lead it, then pilot and adjust before you scale: overlapping steps, not all at once. And phase the big jumps, one level at a time. If a task loses here, don't change its balance point; change the pace.
 
 If a task loses on cost or risk, revisit its balance point. Before anything goes live, test it: run the new workflow alongside the old one, check the outputs, then let it run.
 
@@ -161,7 +152,7 @@ AI is the same. Swap it in and the day doesn't change. Redesign the work and it 
 1. **Find the wasted time.** AI can draft the offer letter in five minutes, but if it still needs three signatures and waits for Tuesday's comp meeting, you saved five minutes, not two weeks. Approve by exception: inside the pre-approved range, it goes straight through. Same for meetings: if a meeting exists to share status, maybe a summary replaces it. Keep meetings for decisions and relationships.
 2. **Limit AI slop.** AI makes output cheap, so we get more of it. Ask a question, get back 100 pages. Nobody reads it, so it gets summarized, and soon we're reading summaries of summaries. In a 2025 survey, 40% of U.S. desk workers had received this kind of "workslop" in the past month, and each piece took about two hours to deal with. Set rules up front for what AI output should look like, ask for less, and remember that the sender owns what they send.
 
-A tangent worth taking: the anthropologist David Graeber's 2018 book *Bullshit Jobs* argued that a lot of work exists mainly to look like work: the box-tickers, the status reports nobody reads, the meetings about meetings. He opened with a 2015 YouGov poll in which 37% of British workers said their job didn't make a meaningful contribution to the world. Later studies found that share much lower, but anyone who has sat through a status meeting knows the feeling. AI makes that kind of work cheaper to produce, so it can grow instead of shrink. The redesign is your chance to ask, for every recurring report and meeting, whether it adds value to the output, just as the tree asks of every task.
+A tangent worth taking: the anthropologist David Graeber's 2018 book *Bullshit Jobs* argued that a lot of work exists mainly to look like work: the box-tickers, the status reports nobody reads, the meetings about meetings. He opened with a 2015 YouGov poll in which 37% of British workers said their job didn't make a meaningful contribution to the world. Later studies found that share much lower, but anyone who has sat through the meeting about the next meeting knows the feeling. AI makes that kind of work cheaper to produce, so it can grow instead of shrink. The redesign is your chance to ask, for every recurring report and meeting, whether it adds value to the output, just as the tree asks of every task.
 
 Then decide what fills the freed-up time: the backlog, the hard cases and exceptions, reviewing and owning the AI's output, customers and colleagues, learning and coaching, or time given back to the people doing the work, like a shorter week, as a real way to share the gains. Check the result against the six basics from stop 1.
 
