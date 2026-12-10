@@ -1,11 +1,11 @@
 ---
-title: "The Cost Ledger and Risk Check: Finance and Risk Tools for AI Role Redesign"
-seo_title: "AI Redesign Cost Ledger and Risk Check (Open-Source Excel Tool)"
+title: "The (Re)design Toolkit: Finance, Risk and Change Tools for AI Role Redesign"
+seo_title: "AI (Re)design Toolkit: Cost Ledger, Risk Check and Change Readiness (Open-Source Excel)"
 slug: before-you-finalize-the-plan
 date: 2026-12-11
 order: 3
 summary: "An open-source Excel tool that borrows from finance, risk and change management: a three-year cost ledger at unsubsidized prices, a risk check that tells you the most AI a task can have, and a change readiness check."
-seo_description: "Open-source Excel tool: a three-year AI cost ledger at unsubsidized prices and a risk and governance check for any AI job redesign, adapted from standard finance and risk management practice."
+seo_description: "Open-source Excel toolkit for any AI job redesign: a three-year cost ledger at unsubsidized prices, a risk and governance check, and a change readiness check, adapted from standard finance, risk and change management practice."
 series: "Redesigning Roles: Open-Source Tool"
 ---
 
@@ -22,7 +22,7 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 .sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
-<div class="series"><strong>Open-source tool: the AI Redesign Cost Ledger and Risk Check.</strong> <a href="/downloads/AI_Redesign_Cost_Ledger_and_Risk_Check.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year cost ledger at unsubsidized prices, with a worked example, a traffic-light risk check that tells you the most AI a task can have, and a change readiness check.</div>
+<div class="series"><strong>Open-source tool: the AI (Re)design Toolkit.</strong> <a href="/downloads/AI_Redesign_Toolkit.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year cost ledger at unsubsidized prices, with a worked example, a traffic-light risk check that tells you the most AI a task can have, and a change readiness check. The first tab has the instructions.</div>
 
 Before an AI redesign goes live, it has to answer three questions. What's the all-in cost, at our volume? What happens if, or when, it goes wrong? And can the organization absorb this much change, this fast? Your colleagues in accounting, risk management and HR answer questions like these every day, so partner closely with them.
 
@@ -83,7 +83,7 @@ Are we compliant? Do we still have the skills in house to fix it? Can we get bac
 
 </div>
 
-This is a checklist, not legal advice. For anything that touches hiring, pay or accommodation decisions, bring in your employment counsel before go-live.
+This is a simplified checklist, not legal advice. For anything that touches hiring, pay or accommodation decisions, bring in your employment counsel before go-live.
 
 ## Change readiness: can the organization absorb this much change, this fast?
 
@@ -102,8 +102,6 @@ A plan can pass on cost and risk and still fail on adoption. Too much change, to
 - **Real adoption.** How will you know people are using the new way, not working around it?
 
 </div>
-
-If a task fails this check, keep its balance point and change the pace.
 
 *Shared at the AI Ready RVA workshop "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI," December 11, 2026.*
 

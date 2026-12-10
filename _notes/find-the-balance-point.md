@@ -137,7 +137,7 @@ Finding the balance point is only the first step. You can't redesign the workflo
 
 If a task loses on cost or risk, revisit its balance point. Before anything goes live, test it: run the new workflow alongside the old one, check the outputs, then let it run.
 
-The open-source [Cost Ledger and Risk Check](/field-notes/before-you-finalize-the-plan.html) has a simplified three-year cost ledger with a worked example, the full risk checklist and a change readiness checklist, to take to your finance, risk and HR partners.
+The open-source [(Re)design Toolkit](/field-notes/before-you-finalize-the-plan.html) has a simplified three-year cost ledger with a worked example, the full risk checklist and a change readiness checklist, to take to your finance, risk and HR partners.
 
 ## 5. A day in the life, redesigned
 

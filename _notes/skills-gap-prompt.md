@@ -11,7 +11,7 @@ series: "Redesigning Roles: Open-Source Prompt"
 
 This prompt compares a current job description with the redesigned version of the role. It identifies the skills and proficiency levels the new role needs, shows the gap, and suggests ways to develop the people in the role today. Paste it into any AI chat tool and replace the [brackets] with your own content.
 
-**From the Dec 11 AI Ready RVA session:** [download the slides (PDF)](/downloads/AI_Ready_RVA_2026-12-11_slides.pdf), footnotes and sources included. The companion [Workflow Redesign Prompt](/field-notes/workflow-redesign-prompt.html) covers step 3.
+**From the Dec 11 AI Ready RVA session:** [download the slides (PDF)](/downloads/AI_Ready_RVA_2026-12-11_slides.pdf), footnotes and sources included.
 
 <style>
 .sg-prompt { position: relative; margin: 28px 0 36px; border: 1px solid var(--card-border); border-left: 4px solid var(--gold); border-radius: 6px; background: #F7F5F2; }
