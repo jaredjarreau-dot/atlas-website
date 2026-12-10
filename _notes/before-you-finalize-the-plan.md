@@ -1,11 +1,11 @@
 ---
 title: "The (Re)design Toolkit: Finance, Risk and Change Tools for AI Role Redesign"
-seo_title: "AI (Re)design Toolkit: Cost Ledger, Risk Check and Change Readiness (Open-Source Excel)"
+seo_title: "AI (Re)design Toolkit: Investment Ledger, Risk Check and Change Readiness (Open-Source Excel)"
 slug: before-you-finalize-the-plan
 date: 2026-12-11
 order: 3
-summary: "An open-source Excel tool that borrows from finance, risk and change management: a three-year cost ledger at unsubsidized prices, a risk check that tells you the most AI a task can have, and a change readiness check."
-seo_description: "Open-source Excel toolkit for any AI job redesign: a three-year cost ledger at unsubsidized prices, a risk and governance check, and a change readiness check, adapted from standard finance, risk and change management practice."
+summary: "An open-source Excel tool that borrows from finance, risk and change management: a three-year investment ledger at unsubsidized prices, a risk check that tells you the most AI a task can have, and a change readiness check."
+seo_description: "Open-source Excel toolkit for any AI job redesign: a three-year investment ledger at unsubsidized prices, a risk and governance check, and a change readiness check, adapted from standard finance, risk and change management practice."
 series: "Redesigning Roles: Open-Source Tool"
 ---
 
@@ -22,44 +22,47 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 .sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
-<div class="series"><strong>Open-source tool: the AI (Re)design Toolkit.</strong> <a href="/downloads/AI_Redesign_Toolkit.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year cost ledger at unsubsidized prices, with a worked example, a traffic-light risk check that tells you the most AI a task can have, and a change readiness check. The first tab has the instructions.</div>
+<div class="series"><strong>Open-source tool: the AI (Re)design Toolkit.</strong> <a href="/downloads/AI_Redesign_Toolkit.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year investment ledger at unsubsidized prices, with a worked example, a traffic-light risk check that tells you the most AI a task can have, and a change readiness check. The first tab has the instructions.</div>
 
-Before an AI redesign goes live, it has to answer three questions. What's the all-in cost, at our volume? What happens if, or when, it goes wrong? And can the organization absorb this much change, this fast? Your colleagues in accounting, risk management and HR answer questions like these every day, so partner closely with them.
+Before an AI redesign goes live, it has to answer three questions. What's the all-in investment, at our volume? What happens if, or when, it goes wrong? And can the organization absorb this much change, this fast? Your colleagues in accounting, risk management and HR answer questions like these every day, so partner closely with them.
 
-This page and the open-source workbook adapt two of their standard tools to a role (re)design. The cost ledger is the multi-year view finance uses to weigh any investment. The risk check works like the risk matrix a risk team uses to rank organizational risk, applied to a single task. The change readiness check is a short list to work through with HR or your change management lead. A task's balance point is a draft until it holds up under all three. If it doesn't, move it one level closer to the person and run the numbers again.
+This page and the open-source workbook adapt two of their standard tools to a role (re)design. The investment ledger is the multi-year view finance uses to weigh any spending decision. The risk check works like the risk matrix a risk team uses to rank organizational risk, applied to a single task. The change readiness check is a short list to work through with HR or your change management lead. A task's balance point is a draft until it holds up under all three. If it doesn't, move it one level closer to the person and run the numbers again.
 
 **A note on rigor.** This is a deliberately simplified version, built for a first pass on one role. Your finance and risk partners may already have, or want, a more rigorous tool: a full business case with payback and net present value, or your enterprise risk register and its scoring method. Where they do, use theirs, and use this to start the conversation.
 
 *Free to use, share and adapt under a [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.*
 
-## The economics: what's the all-in cost, at our volume?
+## The economics: what's the all-in investment, at our volume?
 
-We know what people cost and how long the work takes, so we can do that math. We know what AI costs too, but today's prices are probably subsidized, so do the math at unsubsidized prices. And volume matters: something that happens five times a year rarely pays for an agent; something that happens 500 times a week might.
+We know what we invest in people and how long the work takes, so we can do that math. We can price the AI side too, but today's prices are probably subsidized, so do the math at unsubsidized prices. And volume matters: something that happens five times a year rarely pays for an agent; something that happens 500 times a week might.
 
 <div class="check" markdown="1">
 
 **Checklist**
 
-- **Today's cost.** How many times a year does the task happen, how long does it take, and what does an hour of that person's time cost with benefits?
+- **Today's investment.** How many times a year does the task happen, how long does it take, and what do you invest in an hour of that person's time, with benefits?
 - **Volume.** Is it growing? How alike are the cases? High volume with lots of variation needs more people involved, not fewer.
 - **Tools.** Licenses, usage fees and add-ons. Per-seat licenses tend to grow with use.
 - **Data cleanup and setup.** People are good with messy, unstructured data; AI is getting better, but it's still not great at it. Count the cleanup, the integrations and the hours spent writing the instructions.
-- **Checking the work.** The time a person spends reviewing output at the level you chose. This is the cost most plans leave out.
+- **Checking the work.** The time a person spends reviewing output at the level you chose. This is the investment most plans leave out.
 - **Getting people ready.** Training, and the slower weeks while people learn the new way.
-- **The fallback.** What it costs to keep a manual process working for the day the tool is down.
+- **The fallback.** What it takes to keep a manual process working for the day the tool is down.
 - **Price rise.** Rerun the math with the tool costing 50% more. If the plan only works at today's price, it isn't a plan yet.
 
 </div>
 
-**A worked example (illustrative numbers).** A recruiting coordinator books 300 interviews a year at 20 minutes each, and an hour of their time costs $40 with benefits.
+**A worked example (illustrative numbers).** A recruiting coordinator books 300 interviews a year at 20 minutes each, and you invest $40 an hour in their time, with benefits.
 
 <table class="ledger">
-<tr><th>Cost ledger</th><th>Now</th><th>Year 1</th><th>Year 2</th><th>Year 3</th></tr>
+<tr><th>Investment ledger</th><th>Now</th><th>Year 1</th><th>Year 2</th><th>Year 3</th></tr>
 <tr><td><strong>People:</strong> 100 hours of booking today; 15 hours of checking the work after</td><td>$4,000</td><td>$600</td><td>$600</td><td>$600</td></tr>
 <tr><td><strong>AI and tools:</strong> a scheduling tool license</td><td>–</td><td>$1,800</td><td>$1,800</td><td>$1,800</td></tr>
 <tr><td><strong>Data cleanup, setup and training</strong> (first year only)</td><td>–</td><td>$920</td><td>–</td><td>–</td></tr>
 <tr><td><strong>Total</strong></td><td><strong>$4,000</strong></td><td><strong>$3,320</strong></td><td><strong>$2,400</strong></td><td><strong>$2,400</strong></td></tr>
+<tr><td><strong>Freed up to reinvest</strong> (before the workbook's risk adjustment)</td><td>–</td><td>$680</td><td>$1,600</td><td>$1,600</td></tr>
 </table>
+
+The freed-up dollars, and the freed-up time behind them, are yours to reinvest: in the backlog, the hard cases, learning, or the people doing the work. [Step 3](/field-notes/find-the-balance-point.html) covers how to decide.
 
 ## Risk and governance: what happens if, or when, it goes wrong?
 
@@ -87,7 +90,7 @@ This is a simplified checklist, not legal advice. For anything that touches hiri
 
 ## Change readiness: can the organization absorb this much change, this fast?
 
-A plan can pass on cost and risk and still fail on adoption. Too much change, too quickly, is one of the most common reasons a redesign doesn't stick. It's the Change Readiness tab in the workbook: work through it with your HR or change management partner.
+A plan can pass on investment and risk and still fail on adoption. Too much change, too quickly, is one of the most common reasons a redesign doesn't stick. It's the Change Readiness tab in the workbook: work through it with your HR or change management partner.
 
 <div class="check" markdown="1">
 
@@ -107,6 +110,6 @@ A plan can pass on cost and risk and still fail on adoption. Too much change, to
 
 <div class="sources" markdown="1">
 
-**Sources:** Gartner (2025), "Over 40% of Agentic AI Projects Will Be Canceled by End of 2027." The cost ledger's risk adjustment follows Forrester's Total Economic Impact methodology; the risk check is adapted from the Government of Canada's Algorithmic Impact Assessment and the NIST AI Risk Management Framework. *Moffatt v. Air Canada*, 2024 BCCRT 149. FAA Safety Alerts for Operators 13002 (2013) and 17007 (2017).
+**Sources:** Gartner (2025), "Over 40% of Agentic AI Projects Will Be Canceled by End of 2027." The investment ledger's risk adjustment follows Forrester's Total Economic Impact methodology; the risk check is adapted from the Government of Canada's Algorithmic Impact Assessment and the NIST AI Risk Management Framework. *Moffatt v. Air Canada*, 2024 BCCRT 149. FAA Safety Alerts for Operators 13002 (2013) and 17007 (2017).
 
 </div>

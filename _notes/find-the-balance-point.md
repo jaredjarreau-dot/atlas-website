@@ -5,7 +5,7 @@ slug: find-the-balance-point
 date: 2026-12-11
 order: 6
 summary: "Step 3 of 5, where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three-headed boss every plan has to beat, and what fills the freed-up time."
-seo_description: "Where you earn an AI job redesign: what makes a job worth doing, six levels of human-AI balance, a decision tree for each task, cost and risk checks, and the freed-up time. Step 3 of 5."
+seo_description: "Where you earn an AI job redesign: what makes a job worth doing, six levels of human-AI balance, a decision tree for each task, investment and risk checks, and the freed-up time. Step 3 of 5."
 series: "Redesigning Roles: Step 3 of 5"
 card_title: "(Re)design the Work"
 card_summary: "Where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three-headed boss every plan has to beat, and what fills the freed-up time."
@@ -41,7 +41,7 @@ This series comes from my AI Ready RVA talk, "What a Way to Make a Living" (Dece
 1. **Back to basics:** what makes a job worth doing.
 2. **The human-AI balance:** six levels, from AI on its own to no AI at all.
 3. **Find the balance point:** let AI propose a route, then run each task through a decision tree.
-4. **The boss fight:** the all-in cost, what happens when it goes wrong, and how fast the organization can absorb the change.
+4. **The boss fight:** the all-in investment, what happens when it goes wrong, and how fast the organization can absorb the change.
 5. **A day in the life, redesigned:** where the freed-up time goes.
 
 ## 1. Back to basics: what makes a job worth doing?
@@ -116,15 +116,15 @@ The tree shows where a task could end up. How fast it gets there is a separate d
 
 Finding the balance point is only the first step. You can't redesign the workflow until the plan beats the boss, and every good game ends with a boss fight. This one is a three-headed hydra: beat one or two heads and the plan still loses.
 
-**Head one, economics: what's the all-in cost, at our volume?** This is the one everyone sees coming. We know what people cost and how long the work takes, so we can do that math. We know what AI costs too, but today's prices are probably subsidized, so do the math at unsubsidized prices. Add data cleanup (people are good with messy, unstructured data; AI is getting better, but it's still not great at it), the time to review the output, and getting people ready. And volume matters: something that happens five times a year rarely pays for an agent; something that happens 500 times a week might.
+**Head one, economics: what's the all-in investment, at our volume?** This is the one everyone sees coming. We know what we invest in people and how long the work takes, so we can do that math. We can price the AI side too, but today's prices are probably subsidized, so do the math at unsubsidized prices. Add data cleanup (people are good with messy, unstructured data; AI is getting better, but it's still not great at it), the time to review the output, and getting people ready. And volume matters: something that happens five times a year rarely pays for an agent; something that happens 500 times a week might.
 
 **Head two, risk and governance: what happens if, or when, it goes wrong?** This is the one everyone underestimates, until it wrecks the castle. Are we compliant? Do we still have the skills in house to fix it? Can we get back up in a day, or an hour? How big is the hit, in reputation and in cash?
 
-**Head three, change management: can the organization absorb this much change, this fast?** A redesign can win on cost and risk and still lose here. Count how many workflows are changing for the same team at once. Get executive support, equip the managers who will lead it, then pilot and adjust before you scale, in overlapping steps. And phase the big jumps, one level at a time. If a task loses here, don't change its balance point; change the pace.
+**Head three, change management: can the organization absorb this much change, this fast?** A redesign can win on investment and risk and still lose here. Count how many workflows are changing for the same team at once. Get executive support, equip the managers who will lead it, then pilot and adjust before you scale, in overlapping steps. And phase the big jumps, one level at a time. If a task loses here, don't change its balance point; change the pace.
 
-If a task loses on cost or risk, revisit its balance point. Before anything goes live, test it: run the new workflow alongside the old one, check the outputs, then let it run.
+If a task loses on investment or risk, revisit its balance point. Before anything goes live, test it: run the new workflow alongside the old one, check the outputs, then let it run.
 
-The open-source [(Re)design Toolkit](/field-notes/before-you-finalize-the-plan.html) has a simplified three-year cost ledger with a worked example, the full risk checklist and a change readiness checklist, to take to your finance, risk and HR partners.
+The open-source [(Re)design Toolkit](/field-notes/before-you-finalize-the-plan.html) has a simplified three-year investment ledger with a worked example, the full risk checklist and a change readiness checklist, to take to your finance, risk and HR partners.
 
 ## 5. A day in the life, redesigned
 
