@@ -88,6 +88,8 @@ If you've heard "we rolled out AI and nothing changed," that's usually why. And 
 
 [Step 3](/field-notes/find-the-balance-point.html) rebuilds the work: what makes a job worth doing, how much AI each task should get, and the checks a redesign has to pass before it goes live.
 
+*Free to use, share and adapt under a [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.*
+
 <div class="sources" markdown="1">
 
 **Sources:** Chen & Stratton (2026), "Artificial Intelligence in the Firm: Bottlenecks in Software Production," Harvard working paper (Jellyfish data, 655 firms). Autor, Levy & Murnane (2003), "The Skill Content of Recent Technological Change," *Quarterly Journal of Economics* (the task-based view of work).

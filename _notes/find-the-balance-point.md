@@ -139,7 +139,7 @@ Every good game ends with a boss fight, and this one has two bosses. A balance p
 
 If a task loses either fight, revisit its balance point. Before anything goes live, test it: run the new workflow alongside the old one, check the outputs, then let it run.
 
-The free [Cost Ledger and Risk Check](/field-notes/before-you-finalize-the-plan.html) has a three-year cost ledger with a worked example and the full risk checklist.
+The free [Cost Ledger and Risk Check](/field-notes/before-you-finalize-the-plan.html) has a simplified three-year cost ledger with a worked example and the full risk checklist, to take to your finance and risk partners.
 
 ## 5. A day in the life, redesigned
 
@@ -171,6 +171,8 @@ Then decide what fills the freed-up time: the backlog, the hard cases and except
 ## Next
 
 The job is rebuilt. [Step 4](/field-notes/identify-the-skills.html) connects it to people: the skills the redesigned job needs.
+
+*Free to use, share and adapt under a [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.*
 
 <div class="sources" markdown="1">
 

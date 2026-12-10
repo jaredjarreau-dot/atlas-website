@@ -121,6 +121,8 @@ The question every organization should be able to answer before it redesigns a s
 
 With the people commitment in place, [step 2](/field-notes/break-down-the-work.html) breaks down the work: outputs, inputs, then the tasks that connect them.
 
+*Free to use, share and adapt under a [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.*
+
 <div class="sources" markdown="1">
 
 **Sources:** Gallup, U.S. employee engagement (Oct. 28, 2026). Klarna CEO Sebastian Siemiatkowski, Bloomberg TV (Dec. 2024). Gallup and Bentley University, Business in Society Study (2026). Pew Research Center, "U.S. Workers Are More Worried Than Hopeful About Future AI Use in the Workplace" (Feb. 2025). Gartner customer service surveys (July 2024; Aug. 2026). Edelman Trust Barometer Flash Poll, "Trust and AI at a Crossroads" (Nov. 2025). Raff & Summers (1987), "Did Henry Ford Pay Efficiency Wages?", *Journal of Labor Economics*. The Henry Ford, "Ford's Five-Dollar Day."

@@ -111,6 +111,8 @@ It isn't a get-rich-quick scheme. It takes effort and time, and it's a moving ta
 
 And if your organization wants to stay fully human, these principles still work: set every task to Practitioner. Designing a compelling job, weighing the investment against the return, managing the risk and getting the process basics right apply to every workflow. They applied in 1980, when Dolly sang about working 9 to 5, and they apply today.
 
+*Free to use, share and adapt under a [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.*
+
 <div class="sources" markdown="1">
 
 **Sources:** Vendraminelli, Bojinov et al. (2025), Harvard Business School working paper on generative AI and cross-domain expertise. Gallup (July and Oct. 2026), analyses of AI adoption and employee engagement; associations, not proof of cause. McKinsey (March 2025), "The State of AI: How Organizations Are Rewiring to Capture Value."

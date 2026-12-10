@@ -18,7 +18,7 @@ This prompt gives an AI tool a workflow's inputs and its output, without today's
 @media (max-width: 600px) { .sg-prompt pre { padding: 56px 16px 16px; font-size: 13px; } }
 </style>
 
-<p class="reuse"><em>Free to use and adapt, with credit to Atlas Strategies.</em></p>
+<p class="reuse"><em>Free to use, share and adapt under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 license (CC BY 4.0)</a>. Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.</em></p>
 
 <div class="sg-prompt">
 <button type="button" class="sg-copy" data-target="sg-prompt-text" aria-label="Copy the prompt to your clipboard">Copy prompt</button>

@@ -80,6 +80,8 @@ Take your company's name off the job descriptions, never use employee names, and
 
 You now know what the job needs: the demand side. [Step 5](/field-notes/mind-the-gap.html) compares it with what your people have today, and answers the four questions.
 
+*Free to use, share and adapt under a [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.*
+
 <div class="sources" markdown="1">
 
 **Sources:** Harvard Business School and Burning Glass Institute (2024), "Skills-Based Hiring: The Long Road from Pronouncements to Practice." O*NET OnLine, U.S. Department of Labor: skills with importance and level ratings for every occupation.

@@ -27,9 +27,9 @@ Before an AI redesign goes live, it has to answer two questions: what's the all-
 
 This page and the free workbook adapt two of their standard tools to a role (re)design. The cost ledger is the multi-year view finance uses to weigh any investment. The risk check works like the risk matrix a risk team uses to rank organizational risk, applied to a single task. A task's balance point is a draft until it holds up under both. If it doesn't, move it one level closer to the person and run the numbers again.
 
-It's part of [step 3 of the "What a Way to Make a Living" series](/field-notes/find-the-balance-point.html), where you find each task's balance point.
+**A note on rigor.** This is a deliberately simplified version, built for a first pass on one role. Your finance and risk partners may already have, or want, a more rigorous tool: a full business case with payback and net present value, or your enterprise risk register and its scoring method. Where they do, use theirs, and use this to start the conversation.
 
-*Free to use and adapt, with credit to Atlas Strategies.*
+*Free to use, share and adapt under a [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.*
 
 ## The economics: what's the all-in cost, at our volume?
 
