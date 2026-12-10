@@ -97,6 +97,6 @@ This prompt gives you a first draft, not an answer. Before you use the result:
 
 ## What comes next
 
-This prompt maps the **demand side**: the skills a redesigned role needs. The next step is the **supply side**: the skills your people have today. The gap between the two is what drives strategic workforce planning. It tells you where to build, borrow, buy or bot.
+This prompt maps the **demand side**: the skills a redesigned role needs. The next step is the **supply side**: the skills your people have today. The gap between the two is what drives strategic workforce planning.
 
-*Built for the AI Ready RVA HR Cohort workshop, December 11, 2026.*
+*Shared at the AI Ready RVA workshop "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI," December 11, 2026.*
