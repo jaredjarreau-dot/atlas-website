@@ -95,7 +95,7 @@ Start small. Pick one workflow or one job, break it down, build it back up, iden
 
 ## The four questions: my answers, and yours
 
-Here's how I'd answer the four questions we started with. Yours will depend on your organization, and they should.
+Here's how I'd answer the four questions we started with. Yours will depend on your organization.
 
 1. **What should people do?** Own the outcomes. Be there, build trust and make the judgment calls.
 2. **What should AI do?** The work that passes the decision tree and survives the boss fight. Designed responsibly, AI can have a role in the workflow.
@@ -113,6 +113,12 @@ AI has the greatest payoff when you redesign the work. When McKinsey looked at 2
 It isn't a get-rich-quick scheme. It takes effort and time, and it's a moving target, which makes it hard. But it's totally worth doing.
 
 And if your organization wants to stay fully human, these principles still work: set every task to Practitioner. Designing a compelling job, weighing the investment against the return, managing the risk and getting the process basics right apply to every workflow. They applied in 1980, when Dolly sang about working 9 to 5, and they apply today.
+
+## Want a hand with the first one?
+
+The first redesign is the hardest, because you're learning the method and doing the work at the same time. That's what I do at Atlas Strategies: I work alongside your managers and HR team on the first workflow, from breaking down the work to the new job description, the skills plan and what it means for pay, so your team can run the next ones on its own.
+
+[Schedule a discovery session](https://calendar.app.google/XVKTM5rpDtDagXVy5) or email me at [jared@atlas-strategies.co](mailto:jared@atlas-strategies.co).
 
 *Free to use, share and adapt under a [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.*
 
