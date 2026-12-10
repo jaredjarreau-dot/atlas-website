@@ -73,9 +73,9 @@ For each skill, set the level the redesigned job needs. O*NET rates every skill 
 
 ## 4. Map each task to the skills it needs
 
-An expert, or an AI tool, maps each task that stayed human to the skills it requires.
+This is where everything comes together: the redesigned workflow, the new job description, the skills language and the levels. It's also where adoption really begins, because people can only adopt a workflow they have the skills to do. So map each task that stayed human to the skills it requires, with an expert or an AI tool.
 
-I built an open-source prompt for this: the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Give it the current job description and the redesigned one. It uses O*NET by default, and you can switch it to your own taxonomy. It returns the top skills for the role, the level the job needs today and after the redesign, and ideas for closing the gap. Check the levels it suggests against the ones you set in step 3.
+I built an open-source prompt for this: the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Give it the current job description and the redesigned one. It uses O*NET by default, and you can switch it to your own taxonomy. It returns the top skills for the role, the level the job needs today and after the redesign, and ideas for closing the gap. Check the levels it suggests against the ones you set in move 3.
 
 ## Next
 
