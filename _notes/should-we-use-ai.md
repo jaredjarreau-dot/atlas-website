@@ -114,6 +114,8 @@ Aligning the incentives is how you can earn the adoption.
 
 How does your employee value proposition hold up for each of your three stakeholder groups? Does it reward AI adoption, or at least make room for it? This isn't about giving money away. It's a business case: Ford shared the gains to incentivize adoption, and because it made the company more money.
 
+If your AI business case assumes adoption is a given, [we should chat](https://calendar.app.google/XVKTM5rpDtDagXVy5). Adoption isn't free. It's an investment, and it's the one that decides whether the rest of the plan pays off.
+
 The question every organization should be able to answer before it redesigns a single job: how will our value proposition change to earn adoption?
 
 ## Next
