@@ -139,7 +139,7 @@ Every good game ends with a boss fight, and this one has two bosses. A balance p
 
 If a task loses either fight, revisit its balance point. Before anything goes live, test it: run the new workflow alongside the old one, check the outputs, then let it run.
 
-The free [Cost Ledger and Risk Check](/field-notes/before-you-finalize-the-plan.html) has a three-year cost ledger with a worked example, the full risk checklist and a testing plan.
+The free [Cost Ledger and Risk Check](/field-notes/before-you-finalize-the-plan.html) has a three-year cost ledger with a worked example and the full risk checklist.
 
 ## 5. A day in the life, redesigned
 

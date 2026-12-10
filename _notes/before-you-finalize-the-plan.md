@@ -1,11 +1,11 @@
 ---
-title: "The Cost Ledger and Risk Check: Two Bosses Before Any AI Redesign Goes Live"
+title: "The Cost Ledger and Risk Check: Finance and Risk Tools for AI Role Redesign"
 seo_title: "AI Redesign Cost Ledger and Risk Check (Free Download)"
 slug: before-you-finalize-the-plan
 date: 2026-12-11
 order: 3
-summary: "A free Excel tool for the boss fight in any AI redesign: a three-year cost ledger at unsubsidized prices, a risk check that tells you the most AI a task can have, and a plan for testing before go-live."
-seo_description: "Free Excel tool: a three-year AI cost ledger at unsubsidized prices, a risk and governance check, and a test plan for any AI job redesign before it goes live."
+summary: "A free Excel tool that borrows from finance and risk management: a three-year cost ledger at unsubsidized prices and a risk check that tells you the most AI a task can have."
+seo_description: "Free Excel tool: a three-year AI cost ledger at unsubsidized prices and a risk and governance check for any AI job redesign, adapted from standard finance and risk management practice."
 ---
 
 <style>
@@ -23,13 +23,15 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 
 <div class="series"><strong>Free tool: the AI Redesign Cost Ledger and Risk Check.</strong> <a href="/downloads/AI_Redesign_Cost_Ledger_and_Risk_Check.xlsx">Download it (Excel; also opens in Google Sheets)</a>. A three-year cost ledger at unsubsidized prices, with a worked example, and a traffic-light risk check that tells you the most AI a task can have.</div>
 
-Every AI redesign ends with a boss fight, and there are two bosses. Economics is the big one everyone sees coming: what's the all-in cost, at our volume? Risk and governance is the little one everyone underestimates until he wrecks the castle: what happens if, or when, it goes wrong?
+Before an AI redesign goes live, it has to answer two questions: what's the all-in cost, at our volume, and what happens if, or when, it goes wrong? Your colleagues in accounting and risk management answer questions like these every day, so partner closely with them.
 
-A task's balance point is a draft until it beats both. If it loses either fight, step it back toward the person and try again. This page is the checklist for each fight, plus how to test before go-live. It's part of [step 3 of the "What a Way to Make a Living" series](/field-notes/find-the-balance-point.html), where you find each task's balance point.
+This page and the free workbook adapt two of their standard tools to a role (re)design. The cost ledger is the multi-year view finance uses to weigh any investment. The risk check works like the risk matrix a risk team uses to rank organizational risk, applied to a single task. A task's balance point is a draft until it holds up under both. If it doesn't, move it one level closer to the person and run the numbers again.
+
+It's part of [step 3 of the "What a Way to Make a Living" series](/field-notes/find-the-balance-point.html), where you find each task's balance point.
 
 *Free to use and adapt, with credit to Atlas Strategies.*
 
-## Boss one: economics. What's the all-in cost, at our volume?
+## The economics: what's the all-in cost, at our volume?
 
 We know what people cost and how long the work takes, so we can do that math. We know what AI costs too, but today's prices are probably subsidized, so do the math at unsubsidized prices. And volume matters: something that happens five times a year rarely pays for an agent; something that happens 500 times a week might.
 
@@ -58,9 +60,7 @@ We know what people cost and how long the work takes, so we can do that math. We
 <tr><td><strong>Total</strong></td><td><strong>$4,000</strong></td><td><strong>$3,320</strong></td><td><strong>$2,400</strong></td><td><strong>$2,400</strong></td></tr>
 </table>
 
-It pays, but by less than the vendor demo suggests. If the license rises 50% in year 2, the savings shrink from $1,600 to $700. The real win may not be the money at all; it's the 85 hours. Deciding where those hours go is the last stop in [step 3](/field-notes/find-the-balance-point.html).
-
-## Boss two: risk and governance. What happens if, or when, it goes wrong?
+## Risk and governance: what happens if, or when, it goes wrong?
 
 Are we compliant? Do we still have the skills in house to fix it? Can we get back up in a day, or an hour? How big is the hit, in reputation and in cash?
 
@@ -83,16 +83,6 @@ Are we compliant? Do we still have the skills in house to fix it? Can we get bac
 </div>
 
 This is a checklist, not legal advice. For anything that touches hiring, pay or accommodation decisions, bring in your employment counsel before go-live.
-
-## Then: test before it goes live
-
-1. **Set the bar in advance.** Decide what "good enough" means (accuracy, turnaround, complaints) before you look at results.
-2. **Run it alongside the old way.** Do the task both ways for a set number of cases or weeks, and compare the outputs.
-3. **Check the exceptions on purpose.** Feed it the unusual cases, not just the easy ones.
-4. **Have the named owner sign off,** against the bar from step 1.
-5. **Go live, and keep watching.** Review a sample on a schedule, and keep the manual backup ready.
-
-If it doesn't pass, step the task one level closer to the person and test again.
 
 *Shared at the AI Ready RVA workshop "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI," December 11, 2026.*
 
