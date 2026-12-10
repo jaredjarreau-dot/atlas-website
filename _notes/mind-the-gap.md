@@ -40,7 +40,7 @@ In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Rol
 - What should people do?
 - What should AI do?
 - What does that mean for our workforce plan?
-- And how do we earn the adoption?
+- And how do we earn AI adoption?
 
 </div>
 

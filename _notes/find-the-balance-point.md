@@ -40,7 +40,7 @@ In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Rol
 - What should people do?
 - What should AI do?
 - What does that mean for our workforce plan?
-- And how do we earn the adoption?
+- And how do we earn AI adoption?
 
 </div>
 
@@ -93,11 +93,11 @@ Whatever level you pick, the accountability doesn't move. Someone still owns the
 
 ## 3. Find the balance point
 
-**Let AI propose the route.** In 2016, Google DeepMind's AlphaGo played world champion Lee Sedol at Go. In game two, AlphaGo played Move 37, a move it estimated a human expert would make about once in 10,000 tries. It went against centuries of conventional teaching, and it won the game. Two games later, Lee Sedol answered with Move 78, a move AlphaGo gave the same odds, and won that game. Since AI arrived, human Go players have made better and more original moves.
+**Let AI propose the route.** In 2016, Google DeepMind's AlphaGo played world champion Lee Sedol at Go. In game two, AlphaGo played Move 37, a move it estimated a human expert would make about once in 10,000 tries. It went against centuries of conventional teaching, and it won the game. Two games later, Lee Sedol answered with Move 78, a move AlphaGo gave the same odds, and won that game. Since AI arrived, human Go players have made better and more original moves, taking the game to a higher level.
 
-Your workflow isn't Go. Go has a clear goal, fixed rules and millions of practice games, which is why a person still judges the route. But the lesson carries over: give your AI tool only the inputs and the output, tell it to ignore how you do the work today, and ask it to design the route. It may come back with something against conventional wisdom. That's the point: take it and get more creative. The free [Workflow Redesign Prompt](/field-notes/workflow-redesign-prompt.html) does exactly this.
+Your workflow isn't Go. Go has a clear goal, fixed rules and millions of practice games, which is why a person still judges the route. But the lesson carries over: give your AI tool only the inputs and the output, tell it to ignore how you do the work today, and ask it to design the route. It may come back with something against conventional wisdom. That's the point. The redesign is still yours to own, not the AI's. You're the domain expert, and this gives you a new way to look at the process: take what it suggests and push it further. The free [Workflow Redesign Prompt](/field-notes/workflow-redesign-prompt.html) does exactly this.
 
-**Then run each task through the tree.** With a proposed workflow next to today's, take each task in the new one through these questions.
+**Then run each task through the decision tree.** With a proposed workflow next to today's, take each task in the new one through these questions.
 
 
 **Start: does this task add value to the output?** If not, cut it, unless there's a compliance or regulatory reason it has to stay. Michael Hammer said it in 1990: "Don't automate, obliterate."
@@ -147,7 +147,7 @@ You've balanced the tasks and beaten the bosses. This last stop decides whether 
 
 In Asana's survey of knowledge workers, 58% of the day goes to work about work: email, meetings, approvals, status updates. A third goes to the skilled work people were hired for, and under 10% to strategy.
 
-Remember Ford and electricity from [step 1](/field-notes/should-we-use-ai.html)? Here's how he built that workflow. When factories got electricity, most just swapped the big steam engine for a big electric motor and kept the same floor plan. Productivity barely moved for decades. Ford redesigned instead: motors on groups of machines, then on each machine, so every tool could sit where the work needed it, in the order the work happens. That redesign helped make the moving assembly line possible.
+Remember Ford and electricity from [step 1](/field-notes/should-we-use-ai.html)? Here's how he built that workflow. When factories got electricity, most just swapped the big steam engine for a big electric motor and kept the same floor plan. Productivity barely moved for decades. Ford redesigned the workflow instead: motors on groups of machines, then on each machine, so every tool could sit where the work needed it, in the order the work happens. That redesign helped make the moving assembly line possible.
 
 AI is the same. Swap it in and the day doesn't change. Redesign the work and it does. Two places to start:
 
@@ -156,7 +156,7 @@ AI is the same. Swap it in and the day doesn't change. Redesign the work and it 
 
 A tangent worth taking: the anthropologist David Graeber's 2018 book *Bullshit Jobs* argued that a lot of work exists mainly to look like work: the box-tickers, the status reports nobody reads, the meetings about meetings. He opened with a 2015 YouGov poll in which 37% of British workers said their job didn't make a meaningful contribution to the world. Later studies found that share much lower, but anyone who has sat through a status meeting knows the feeling. AI makes that kind of work cheaper to produce, so it can grow instead of shrink. The redesign is your chance to ask, for every recurring report and meeting, whether it adds value to the output, just as the tree asks of every task.
 
-Then decide what fills the freed-up time: the backlog, the hard cases and exceptions, reviewing and owning the AI's output, customers and colleagues, learning and coaching, even time off. Check the result against the six basics from stop 1.
+Then decide what fills the freed-up time: the backlog, the hard cases and exceptions, reviewing and owning the AI's output, customers and colleagues, learning and coaching, or time given back to the people doing the work, like a shorter week, as a real way to share the gains. Check the result against the six basics from stop 1.
 
 **Be intentional about what goes back into the job, or the inbox will decide for you.**
 
