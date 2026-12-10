@@ -6,6 +6,9 @@ date: 2026-12-11
 order: 6
 summary: "Step 3 of 5, where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three bosses every plan has to beat, and what fills the freed-up time."
 seo_description: "Where you earn an AI job redesign: what makes a job worth doing, six levels of human-AI balance, a decision tree for each task, cost and risk checks, and the freed-up time. Step 3 of 5."
+series: "Redesigning Roles: Step 3 of 5"
+card_title: "(Re)design the Work"
+card_summary: "Where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three bosses every plan has to beat, and what fills the freed-up time."
 ---
 
 <style>

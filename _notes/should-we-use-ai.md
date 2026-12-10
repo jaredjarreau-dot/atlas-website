@@ -6,6 +6,9 @@ date: 2026-12-11
 order: 8
 summary: "Step 1 of 5: cutting heads is the wrong place to start. Make a people commitment, answer What's In It For Me for every group, and align the incentives to earn the adoption."
 seo_description: "Cutting heads is the wrong place to start with AI. Make a people commitment, answer What's In It For Me, and align the incentives to earn adoption. Step 1 of 5."
+series: "Redesigning Roles: Step 1 of 5"
+card_title: "Start With a People Commitment"
+card_summary: "Cutting heads is the wrong place to start. Make a people commitment, answer What's In It For Me for every group, and align the incentives to earn AI adoption."
 ---
 
 <style>

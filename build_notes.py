@@ -132,7 +132,7 @@ ARTICLE_TEMPLATE = """\
             <a href="/field-notes.html">Field Notes</a>
         </div>
         <h1 class="fn-article-title">{title}</h1>
-        <p class="fn-article-meta">{date}</p>
+        <p class="fn-article-meta">{date}{series_meta}</p>
     </div>
 </header>
 
@@ -205,7 +205,7 @@ INDEX_TEMPLATE = """\
 CARD_TEMPLATE = """\
         <article class="fn-card">
             <span class="fn-date">{date}</span>
-            <h2 class="fn-card-title">
+{series_html}            <h2 class="fn-card-title">
                 <a href="/field-notes/{slug}.html">{title}</a>
             </h2>
             <p class="fn-card-summary">{summary}</p>
@@ -240,7 +240,9 @@ def build():
         body_html = markdown.markdown(body, extensions=["extra", "nl2br"])
 
         cta_heading = meta.get("cta_heading", CTA_HEADING)
+        series = meta.get("series", "")
         article_html = ARTICLE_TEMPLATE.format(
+            series_meta=f" &middot; {series}" if series else "",
             title=title,
             summary=summary,
             date=date_str,
@@ -269,6 +271,7 @@ def build():
             "date_str": date_str,
             "dt": dt,
             "order": int(meta.get("order", 99)),
+            "series": series,
         })
 
     # Sort newest first; posts sharing a date use the optional `order:` field (1 = top)
@@ -281,6 +284,7 @@ def build():
             slug=p["slug"],
             title=p["title"],
             summary=p["summary"],
+            series_html=f'            <p class="fn-series">{p["series"]}</p>\n' if p["series"] else "",
         )
         for p in posts
     )

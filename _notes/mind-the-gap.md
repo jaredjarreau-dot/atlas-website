@@ -6,6 +6,9 @@ date: 2026-12-11
 order: 4
 summary: "Step 5 of 5: compare the skills the redesigned job needs with what your people have today, decide who's involved, and answer the four questions: what people should do, what AI should do, what it means for the workforce plan, and how to earn the adoption."
 seo_description: "Compare the skills a redesigned job needs with what your people have, decide who's involved, and answer what people and AI should do. Step 5 of 5 of an AI job redesign."
+series: "Redesigning Roles: Step 5 of 5"
+card_title: "Mind the Gap"
+card_summary: "Compare the skills the redesigned job needs with what your people have today, decide who's involved, and answer the four questions: what people should do, what AI should do, what it means for the workforce plan, and how to earn AI adoption."
 ---
 
 <style>

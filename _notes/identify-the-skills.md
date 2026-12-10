@@ -4,8 +4,11 @@ seo_title: "AI Job Redesign, Step 4: Identify the Skills That Stay Human"
 slug: identify-the-skills
 date: 2026-12-11
 order: 5
-summary: "Step 4 of 5: connect the redesigned job to people. Update the job description, agree on a skills language, map each human task to skills and set the proficiency each one needs."
+summary: "Step 4 of 5: connect the redesigned job to people. Update the job description, agree on a skills language, set the proficiency each skill needs, then map each human task to skills."
 seo_description: "Connect a redesigned job to people: update the job description, agree on a skills taxonomy, map tasks to skills and set proficiency levels. Step 4 of 5 of an AI job redesign."
+series: "Redesigning Roles: Step 4 of 5"
+card_title: "Identify the Skills That Stay Human"
+card_summary: "Connect the redesigned job to people. Update the job description, agree on a skills language, set the proficiency each skill needs, then map each human task to skills."
 ---
 
 <style>
