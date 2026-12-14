@@ -4,9 +4,9 @@ seo_title: "AI Job Redesign, Step 2: Break Down the Work"
 slug: break-down-the-work
 date: 2026-12-11
 order: 7
-summary: "Step 2 of 5: before AI enters the conversation, break one workflow into its outputs, inputs and today's tasks. Skip this step and the bottleneck just moves."
-seo_description: "Before AI enters the conversation, break a workflow into outputs, inputs and today's tasks, or the bottleneck just moves. Step 2 of 5 of an AI job redesign."
-series: "Redesigning Roles: Step 2 of 5"
+summary: "Step 2 of 4: before AI enters the conversation, break one workflow into its outputs, inputs and today's tasks. Skip this step and the bottleneck just moves."
+seo_description: "Before AI enters the conversation, break a workflow into outputs, inputs and today's tasks, or the bottleneck just moves. Step 2 of 4 of an AI job redesign."
+series: "Redesigning Roles: Step 2 of 4"
 card_title: "Break Down the Work"
 card_summary: "Before AI enters the conversation, break one workflow into its outputs, inputs and today's tasks. Skip this step and the bottleneck just moves."
 ---
@@ -29,12 +29,11 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 .sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
-<div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
+<div class="series"><strong>What a Way to Make a Living, a four-part series.</strong><br>
 Step 1: <a href="/field-notes/should-we-use-ai.html">Start with a people commitment</a><br>
 Step 2: Break down the work (you're here)<br>
 Step 3: <a href="/field-notes/find-the-balance-point.html">(Re)design the work</a><br>
-Step 4: <a href="/field-notes/identify-the-skills.html">Identify the skills that stay human</a><br>
-Step 5: <a href="/field-notes/mind-the-gap.html">Mind the gap</a></div>
+Step 4: <a href="/field-notes/mind-the-gap.html">Mind the skills gap</a></div>
 
 This series comes from my AI Ready RVA talk, "What a Way to Make a Living" (December 11, 2026). [Step 1](/field-notes/should-we-use-ai.html) made the people commitment. This is step 2: break down the work.
 

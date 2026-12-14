@@ -1,14 +1,14 @@
 ---
-title: "Step 5: Mind the Gap"
-seo_title: "AI Job Redesign, Step 5: Mind the Skills Gap and Start the Plan"
+title: "Step 4: Mind the Skills Gap"
+seo_title: "AI Job Redesign, Step 4: Mind the Skills Gap and Start the Plan"
 slug: mind-the-gap
 date: 2026-12-11
 order: 4
-summary: "Step 5 of 5: compare the skills the redesigned job needs with what your people have today, decide who's involved, and answer the four questions: what people should do, what AI should do, what it means for the workforce plan, and how to earn the adoption."
-seo_description: "Compare the skills a redesigned job needs with what your people have, decide who's involved, and answer what people and AI should do. Step 5 of 5 of an AI job redesign."
-series: "Redesigning Roles: Step 5 of 5"
-card_title: "Mind the Gap"
-card_summary: "Compare the skills the redesigned job needs with what your people have today, decide who's involved, and answer the four questions: what people should do, what AI should do, what it means for the workforce plan, and how to earn AI adoption."
+summary: "Step 4 of 4: connect the redesigned job to people. Map the skills the new job needs, compare them with what your people have today, decide who closes the gap, and answer the four questions."
+seo_description: "Map the skills a redesigned job needs, compare them with what your people have, decide who closes the gap, and answer what people and AI should do. Step 4 of 4 of an AI job redesign."
+series: "Redesigning Roles: Step 4 of 4"
+card_title: "Mind the Skills Gap"
+card_summary: "Connect the redesigned job to people: map the skills the new job needs, compare them with what your people have today, decide who closes the gap, and answer the four questions, including how to earn AI adoption."
 ---
 
 <style>
@@ -29,12 +29,11 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 .sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
-<div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
+<div class="series"><strong>What a Way to Make a Living, a four-part series.</strong><br>
 Step 1: <a href="/field-notes/should-we-use-ai.html">Start with a people commitment</a><br>
 Step 2: <a href="/field-notes/break-down-the-work.html">Break down the work</a><br>
 Step 3: <a href="/field-notes/find-the-balance-point.html">(Re)design the work</a><br>
-Step 4: <a href="/field-notes/identify-the-skills.html">Identify the skills that stay human</a><br>
-Step 5: Mind the gap (you're here)</div>
+Step 4: Mind the skills gap (you're here)</div>
 
 In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI" (December 11, 2026), we set out to answer four questions:
 
@@ -47,11 +46,41 @@ In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Rol
 
 </div>
 
-We answered them in five steps, one role at a time.
+We answered them in four steps, one role at a time.
 
-[Step 4](/field-notes/identify-the-skills.html) mapped the skills the redesigned job needs. This is step 5: mind the gap, and decide who closes it. Then we answer the four questions.
+[Step 3](/field-notes/find-the-balance-point.html) rebuilt the job and made it one worth doing. This is step 4: mind the skills gap. Can the people you have today do the new job? First, map what the new job needs: the demand. Then compare it with what your people have: the supply. Then decide who closes the gap, and answer the four questions.
 
-## Mind the gap: supply, demand and who closes it
+## Part 1: What the new job needs
+
+Four moves:
+
+### 1. Update the job description
+
+Rewrite the job description around its outputs, the tasks that stayed human and the AI tools the job now uses. Tasks that moved to AI don't leave the job: the person is still accountable for the result. So the description should name the tools and say what the person checks, approves and owns in the work the AI does.
+
+Rewriting it isn't enough on its own. When companies dropped degree requirements from job postings, fewer than 1 in 700 hires actually changed, because hiring habits didn't. The new description has to change how people hire, train and promote, not just what the posting says.
+
+### 2. Agree on a skills language
+
+The key is a common language. Pick a skills taxonomy so everyone across the organization, from managers to HR to the people doing the work, talks about skills the same way. O*NET's is free and open. Lightcast, ESCO in Europe and SFIA for IT roles are other options, and your HR system may have one built in.
+
+Whichever you pick, be consistent. The best taxonomy is the one your managers will actually use.
+
+### 3. Set the proficiency level
+
+The same skill shows up at very different levels. Take writing. O*NET's scale runs from writing down a guest's order (level 2) to an email to staff outlining new directives (level 4) to a novel for publication (level 6). Same skill, three very different jobs, and three very different paychecks.
+
+For each skill, set the level the redesigned job needs. O*NET rates every skill in every occupation by importance and level, which gives you a starting point.
+
+### 4. Map each task to the skills it needs
+
+This is where everything comes together: the redesigned workflow, the new job description, the skills language and the levels. It's also where adoption really begins, because people can only adopt a workflow they have the skills to do. So map each task that stayed human to the skills it requires, with an expert or an AI tool.
+
+I built an open-source prompt for this: the [Skills Gap Prompt](/field-notes/skills-gap-prompt.html). Give it the current job description and the redesigned one. It uses O*NET by default, and you can switch it to your own taxonomy. It returns the top skills for the role, the level the job needs today and after the redesign, and ideas for closing the gap. Check the levels it suggests against the ones you set in move 3.
+
+Take your company's name off the job descriptions, never use employee names, and never put pay data into a tool unless you know exactly where the data goes.
+
+## Part 2: Mind the gap: supply, demand and who closes it
 
 The new job is the demand. Your people are the supply. Comparing the two tells you what to do next: retrain, hire, outsource, or bring in a consultant or temporary help while you build the skills in house.
 
@@ -124,6 +153,6 @@ The first redesign is the hardest, because you're learning the method and doing 
 
 <div class="sources" markdown="1">
 
-**Sources:** Vendraminelli, Bojinov et al. (2025), Harvard Business School working paper on generative AI and cross-domain expertise. Gallup (July and Oct. 2026), analyses of AI adoption and employee engagement; associations, not proof of cause. McKinsey (March 2025), "The State of AI: How Organizations Are Rewiring to Capture Value."
+**Sources:** Harvard Business School and Burning Glass Institute (2024), "Skills-Based Hiring: The Long Road from Pronouncements to Practice." O*NET OnLine, U.S. Department of Labor: skills with importance and level ratings for every occupation. Vendraminelli, Bojinov et al. (2025), Harvard Business School working paper on generative AI and cross-domain expertise. Gallup (July and Oct. 2026), analyses of AI adoption and employee engagement; associations, not proof of cause. McKinsey (March 2025), "The State of AI: How Organizations Are Rewiring to Capture Value."
 
 </div>

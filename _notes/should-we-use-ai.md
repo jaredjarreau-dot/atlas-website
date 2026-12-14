@@ -4,9 +4,9 @@ seo_title: "AI Job Redesign, Step 1: Start With a People Commitment"
 slug: should-we-use-ai
 date: 2026-12-11
 order: 8
-summary: "Step 1 of 5: cutting heads is the wrong place to start. Make a people commitment, answer What's In It For Me for every group, and align the incentives to earn the adoption."
-seo_description: "Cutting heads is the wrong place to start with AI. Make a people commitment, answer What's In It For Me, and align the incentives to earn adoption. Step 1 of 5."
-series: "Redesigning Roles: Step 1 of 5"
+summary: "Step 1 of 4: cutting heads is the wrong place to start. Make a people commitment, answer What's In It For Me for every group, and align the incentives to earn the adoption."
+seo_description: "Cutting heads is the wrong place to start with AI. Make a people commitment, answer What's In It For Me, and align the incentives to earn adoption. Step 1 of 4."
+series: "Redesigning Roles: Step 1 of 4"
 card_title: "Start With a People Commitment"
 card_summary: "Cutting heads is the wrong place to start. Make a people commitment, answer What's In It For Me for every group, and align the incentives to earn AI adoption."
 ---
@@ -29,12 +29,11 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 .sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
-<div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
+<div class="series"><strong>What a Way to Make a Living, a four-part series.</strong><br>
 Step 1: Start with a people commitment (you're here)<br>
 Step 2: <a href="/field-notes/break-down-the-work.html">Break down the work</a><br>
 Step 3: <a href="/field-notes/find-the-balance-point.html">(Re)design the work</a><br>
-Step 4: <a href="/field-notes/identify-the-skills.html">Identify the skills that stay human</a><br>
-Step 5: <a href="/field-notes/mind-the-gap.html">Mind the gap</a></div>
+Step 4: <a href="/field-notes/mind-the-gap.html">Mind the skills gap</a></div>
 
 In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Roles and Identifying Skills in the Age of AI" (December 11, 2026), we set out to answer four questions:
 
@@ -47,7 +46,7 @@ In my AI Ready RVA presentation, "What a Way to Make a Living: (Re)designing Rol
 
 </div>
 
-We answered them in five steps, one role at a time.
+We answered them in four steps, one role at a time.
 
 This is step 1: start with a people commitment.
 

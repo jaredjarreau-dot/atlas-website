@@ -4,9 +4,9 @@ seo_title: "AI Job Redesign, Step 3: Find the Human-AI Balance Point"
 slug: find-the-balance-point
 date: 2026-12-11
 order: 6
-summary: "Step 3 of 5, where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three-headed boss every plan has to beat, and what fills the freed-up time."
-seo_description: "Where you earn an AI job redesign: what makes a job worth doing, six levels of human-AI balance, a decision tree for each task, investment and risk checks, and the freed-up time. Step 3 of 5."
-series: "Redesigning Roles: Step 3 of 5"
+summary: "Step 3 of 4, where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three-headed boss every plan has to beat, and what fills the freed-up time."
+seo_description: "Where you earn an AI job redesign: what makes a job worth doing, six levels of human-AI balance, a decision tree for each task, investment and risk checks, and the freed-up time. Step 3 of 4."
+series: "Redesigning Roles: Step 3 of 4"
 card_title: "(Re)design the Work"
 card_summary: "Where you earn the redesign: what makes a job worth doing, the human-AI balance, a decision tree for how much AI each task gets, the three-headed boss every plan has to beat, and what fills the freed-up time."
 ---
@@ -29,12 +29,11 @@ th { background: #F7F5F2; color: var(--navy); font-weight: 600; }
 .sources { margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--card-border); }
 </style>
 
-<div class="series"><strong>What a Way to Make a Living, a five-part series.</strong><br>
+<div class="series"><strong>What a Way to Make a Living, a four-part series.</strong><br>
 Step 1: <a href="/field-notes/should-we-use-ai.html">Start with a people commitment</a><br>
 Step 2: <a href="/field-notes/break-down-the-work.html">Break down the work</a><br>
 Step 3: (Re)design the work (you're here)<br>
-Step 4: <a href="/field-notes/identify-the-skills.html">Identify the skills that stay human</a><br>
-Step 5: <a href="/field-notes/mind-the-gap.html">Mind the gap</a></div>
+Step 4: <a href="/field-notes/mind-the-gap.html">Mind the skills gap</a></div>
 
 This series comes from my AI Ready RVA talk, "What a Way to Make a Living" (December 11, 2026). [Step 2](/field-notes/break-down-the-work.html) broke one workflow into outputs, inputs and today's tasks. This is step 3: (re)design the work. It's the longest step, and it's where you earn the redesign. Five stops:
 
@@ -145,7 +144,7 @@ Then decide what fills the freed-up time: the backlog, the hard cases and except
 
 ## Next
 
-The job is rebuilt. [Step 4](/field-notes/identify-the-skills.html) connects it to people: the skills the redesigned job needs.
+The job is rebuilt. [Step 4](/field-notes/mind-the-gap.html) connects it to people: the skills the redesigned job needs, and the gap between those and what your people have today.
 
 *Free to use, share and adapt under a [Creative Commons Attribution 4.0 license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Please credit Atlas Strategies (atlas-strategies.co) and link back to this page.*
 
