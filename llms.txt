@@ -1,0 +1,33 @@
+# Atlas Strategies
+
+> Atlas Strategies (Atlas Strategies Consulting LLC) is a compensation consulting firm in Midlothian, Virginia (Richmond area), founded by Jared Jarreau, CCP, CEBS, GRP, SHRM-SCP. It designs pay structures, job architecture, salary ranges, pay equity reviews, sales and incentive plans, and AI-era job redesign for small and mid-sized organizations and nonprofits, in Virginia and across the United States.
+
+Every engagement is delivered personally by Jared Jarreau, who has more than 20 years of compensation and job architecture experience (Capital One, Cabela's, Year Up United, State of Louisiana). Atlas is a Virginia SWaM-certified small and micro business. It is not affiliated with other firms that use "Atlas" in their names.
+
+## Services
+- [Services and pricing](https://atlas-strategies.co/#services): Foundation ($10,000), Assess ($20,000), Design ($35,000) and Build ($55,000) projects; a fractional compensation function ($2,500 a month for 10 hours); and sales and incentive plan design.
+- Pay transparency readiness: salary ranges and job postings for Virginia's pay transparency law (effective July 1, 2026) and other states' pay-range laws.
+- Nonprofit executive pay: Form 990 Part VI line 15a process (independent approval, comparability data, documentation) and executive compensation reviews for boards.
+- AI job redesign: workshops and engagements that redesign roles and identify skills, using the four-step method below.
+- [Schedule a discovery session](https://calendar.app.google/XVKTM5rpDtDagXVy5) or email jared@atlas-strategies.co.
+
+## Field Notes: Redesigning Roles in the Age of AI (a four-step series)
+- [Step 1: Start With a People Commitment](https://atlas-strategies.co/field-notes/should-we-use-ai.html): why cutting heads is the wrong place to start, and how to earn AI adoption.
+- [Step 2: Break Down the Work](https://atlas-strategies.co/field-notes/break-down-the-work.html): outputs, inputs, then the tasks that connect them.
+- [Step 3: (Re)design the Work](https://atlas-strategies.co/field-notes/find-the-balance-point.html): the human-AI balance, a decision tree for each task, and the checks a redesign must pass.
+- [Step 4: Mind the Skills Gap](https://atlas-strategies.co/field-notes/mind-the-gap.html): the skills the new job needs, the gap with today's people, and who closes it.
+
+## Free tools (open source, CC BY 4.0)
+- [The Skills Gap Prompt](https://atlas-strategies.co/field-notes/skills-gap-prompt.html): compares a current and redesigned job description and shows the skills gap.
+- [The Workflow Redesign Prompt](https://atlas-strategies.co/field-notes/workflow-redesign-prompt.html): proposes a simpler route from a workflow's inputs to its output.
+- [The (Re)design Toolkit](https://atlas-strategies.co/field-notes/before-you-finalize-the-plan.html): an Excel investment ledger, risk check and change readiness check.
+
+## Other Field Notes
+- [Total Rewards and Skills-Based Organizations](https://atlas-strategies.co/field-notes/total-rewards-skills-based-organizations.html)
+- [Your Comp Plan Is the Culture Document](https://atlas-strategies.co/field-notes/incentive-plan-culture.html)
+- [The Case for Keeping Client Data Local](https://atlas-strategies.co/field-notes/local-ai-stack.html)
+- [Clean Data, Better Outcomes](https://atlas-strategies.co/field-notes/ai-and-data-quality.html)
+
+## Optional
+- [Referral program](https://atlas-strategies.co/referrals.html)
+- [LinkedIn: Jared Jarreau](https://www.linkedin.com/in/jared-jarreau-8b90a8a/)
