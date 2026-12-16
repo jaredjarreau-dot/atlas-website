@@ -8,3 +8,4 @@ Static site for atlas-strategies.co (GitHub Pages, `CNAME`). **A push to `main` 
 - `downloads/` holds public files (the talk slides PDF); `_drafts/` is unpublished work.
 - Work on a branch, then merge to `main` only on the user's say-so.
 - Check links on the live site with `curl -s -o /dev/null -w "%{http_code}"` after a deploy.
+- After a push to `main` is live, run `.venv/bin/python3 indexnow_ping.py` to tell Bing and the other IndexNow engines which pages changed (it checks the key file is live first; `--dry-run` to preview).
